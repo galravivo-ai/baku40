@@ -44,7 +44,7 @@
 
           <!-- hero with overlaid header -->
           <div style="position:relative; height:760px; overflow:hidden">
-            <img src="assets/photos/flame-towers-red.png" alt="מגדלי הלהבה מעל מפרץ באקו" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 45%">
+            <img src="assets/photos/flame-towers-red.webp" alt="מגדלי הלהבה מעל מפרץ באקו" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 45%">
             <div style="position:absolute; inset:0; background:linear-gradient(to left, rgba(26,29,66,.84) 0%, rgba(26,29,66,.64) 46%, rgba(26,29,66,.18) 100%)"></div>
 
             <div style="position:relative; z-index:30">
@@ -78,7 +78,7 @@
                       </div>
                     </div>
                     <a href="{{ megaHref }}" style="background:#FFFFFF; border:1px solid #E4E7EC; border-radius:12px; padding:18px; display:flex; flex-direction:column; gap:12px; text-decoration:none">
-                      <img src="assets/photos/skyline-dusk.png" alt="" style="height:130px; width:100%; object-fit:cover; border-radius:10px; display:block">
+                      <img src="assets/photos/skyline-dusk.webp" alt="" style="height:130px; width:100%; object-fit:cover; border-radius:10px; display:block">
                       <div style="font:700 13px 'Heebo',sans-serif; color:#1A63B8">מומלץ במערכת</div>
                       <div style="font:700 20px/1.35 'Heebo',sans-serif; color:#262A5B">{{ megaFeatureTitle }}</div>
                       <div style="font:400 15px/1.6 'Assistant',sans-serif; color:#2A2A30">{{ megaFeatureText }}</div>
@@ -153,7 +153,7 @@
                   </sc-for>
                 </div>
               </div>
-              <img src="assets/photos/nizami-street.png" alt="רחוב נזאמי במרכז באקו" style="width:100%; height:100%; object-fit:cover; display:block">
+              <img src="assets/photos/nizami-street.webp" alt="רחוב נזאמי במרכז באקו" style="width:100%; height:100%; object-fit:cover; display:block">
             </div>
           </div>
 
@@ -539,7 +539,7 @@
           </div>
 
           <div style="position:relative; height:460px; overflow:hidden; background:#262A5B">
-            <img src="assets/photos/flame-towers-day.png" alt="מגדלי הלהבה מעל מרכז באקו" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 45%; display:block">
+            <img src="assets/photos/flame-towers-day.webp" alt="מגדלי הלהבה מעל מרכז באקו" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 45%; display:block">
             <div style="position:absolute; inset:0; background:linear-gradient(to bottom, rgba(26,29,66,0) 10%, rgba(26,29,66,.78) 45%, rgba(26,29,66,.96) 100%)"></div>
             <div style="position:absolute; inset-inline:0; bottom:0; padding:0 20px 24px; display:flex; flex-direction:column; gap:12px">
               <h1 style="font:800 36px/1.12 'Heebo',sans-serif; color:#FFFFFF; margin:0; text-wrap:balance">באקו, בלי ניחושים</h1>
@@ -703,7 +703,7 @@
                 </sc-for>
               </div>
               <div style="padding:12px; display:flex; gap:12px; align-items:center; border-top:1px solid #E3EBF5">
-                <img src="assets/photos/maiden-tower.png" alt="" style="width:56px; height:56px; border-radius:8px; object-fit:cover; flex-shrink:0">
+                <img src="assets/photos/maiden-tower.webp" alt="" style="width:56px; height:56px; border-radius:8px; object-fit:cover; flex-shrink:0">
                 <div style="flex:1; min-width:0">
                   <div style="font:700 17px 'Heebo',sans-serif; color:#262A5B">{{ pinName }}</div>
                   <div style="font:400 14px/1.45 'Assistant',sans-serif; color:#6E6B78">{{ pinNearby }}</div>
@@ -874,19 +874,19 @@ class Component extends DCLogic {
     ],
     attractions: [
       { id: 'old-city', photo: '', name: 'העיר העתיקה', area: 'העיר העתיקה', dur: '2–3 שעות', tags: ['חובה', 'היסטוריה', 'חינם'], note: 'הליבה ההיסטורית של באקו, מוקפת חומה ומוכרת כאתר מורשת עולמית. הרחובות עצמם ללא תשלום; חלק מהאתרים בתוכה דורשים כניסה.', x: 30, y: 62, cat: 'att' },
-      { id: 'maiden', photo: 'assets/photos/maiden-tower.png', name: 'מגדל הבתולה', area: 'העיר העתיקה', dur: '40 דקות', tags: ['היסטוריה', 'תצפית'], note: 'מגדל אבן בתוך העיר העתיקה, עם מדרגות צרות ותצפית על הגגות והמפרץ. עולים במהירות, ולכן קל לשלב אותו בסיור רגלי.', x: 34, y: 58, cat: 'att' },
-      { id: 'heydar', photo: 'assets/photos/heydar-center.png', name: 'מרכז היידר אלייב', area: 'נרימנוב', dur: '1.5–2 שעות', tags: ['חובה', 'אדריכלות', 'מוזיאונים'], note: 'בניין בעיצוב זהא חדיד, מחוץ למרכז ההיסטורי. שווה נסיעה נפרדת, ולא לנסות לדחוס אותו בין שתי אטרקציות בעיר העתיקה.', x: 66, y: 30, cat: 'att' },
-      { id: 'flame', photo: 'assets/photos/flame-towers-red.png', name: 'מגדלי הלהבה', area: 'סבאיל', dur: 'תצפית בערב', tags: ['תצפית', 'ערב'], note: 'שלושת המגדלים שמזוהים עם קו הרקיע של באקו. מרשימים בעיקר בחשכה, כשתאורת החזיתות פועלת.', x: 40, y: 44, cat: 'att' },
-      { id: 'boulevard', photo: 'assets/photos/boulevard-wheel.png', name: 'טיילת הים', area: 'הטיילת', dur: '1–2 שעות', tags: ['חינם', 'משפחות', 'ערב'], note: 'טיילת ארוכה לאורך הים הכספי עם גנים, בתי קפה ומתקנים לילדים. נקודת סיום נוחה ליום בעיר העתיקה.', x: 44, y: 76, cat: 'att' },
-      { id: 'fountain', photo: 'assets/photos/nizami-street.png', name: 'כיכר המזרקות', area: 'נזאמי', dur: '1 שעה', tags: ['חינם', 'ערב', 'קניות'], note: 'הכיכר המרכזית של באקו המודרנית, בקצה רחוב נזאמי. הכי חיה בשעות הערב.', x: 48, y: 54, cat: 'att' },
+      { id: 'maiden', photo: 'assets/photos/maiden-tower.webp', name: 'מגדל הבתולה', area: 'העיר העתיקה', dur: '40 דקות', tags: ['היסטוריה', 'תצפית'], note: 'מגדל אבן בתוך העיר העתיקה, עם מדרגות צרות ותצפית על הגגות והמפרץ. עולים במהירות, ולכן קל לשלב אותו בסיור רגלי.', x: 34, y: 58, cat: 'att' },
+      { id: 'heydar', photo: 'assets/photos/heydar-center.webp', name: 'מרכז היידר אלייב', area: 'נרימנוב', dur: '1.5–2 שעות', tags: ['חובה', 'אדריכלות', 'מוזיאונים'], note: 'בניין בעיצוב זהא חדיד, מחוץ למרכז ההיסטורי. שווה נסיעה נפרדת, ולא לנסות לדחוס אותו בין שתי אטרקציות בעיר העתיקה.', x: 66, y: 30, cat: 'att' },
+      { id: 'flame', photo: 'assets/photos/flame-towers-red.webp', name: 'מגדלי הלהבה', area: 'סבאיל', dur: 'תצפית בערב', tags: ['תצפית', 'ערב'], note: 'שלושת המגדלים שמזוהים עם קו הרקיע של באקו. מרשימים בעיקר בחשכה, כשתאורת החזיתות פועלת.', x: 40, y: 44, cat: 'att' },
+      { id: 'boulevard', photo: 'assets/photos/boulevard-wheel.webp', name: 'טיילת הים', area: 'הטיילת', dur: '1–2 שעות', tags: ['חינם', 'משפחות', 'ערב'], note: 'טיילת ארוכה לאורך הים הכספי עם גנים, בתי קפה ומתקנים לילדים. נקודת סיום נוחה ליום בעיר העתיקה.', x: 44, y: 76, cat: 'att' },
+      { id: 'fountain', photo: 'assets/photos/nizami-street.webp', name: 'כיכר המזרקות', area: 'נזאמי', dur: '1 שעה', tags: ['חינם', 'ערב', 'קניות'], note: 'הכיכר המרכזית של באקו המודרנית, בקצה רחוב נזאמי. הכי חיה בשעות הערב.', x: 48, y: 54, cat: 'att' },
       { id: 'carpet', photo: '', name: 'מוזיאון השטיחים', area: 'הטיילת', dur: '1 שעה', tags: ['מוזיאונים', 'משפחות'], note: 'מוזיאון בצורת שטיח מגולגל על הטיילת. מתאים כשמחפשים משהו מקורה, ואפשר לוותר עליו ביום עמוס.', x: 46, y: 72, cat: 'att' },
       { id: 'shirvan', photo: '', name: 'ארמון השירוואנשאהים', area: 'העיר העתיקה', dur: '1–1.5 שעות', tags: ['חובה', 'היסטוריה'], note: 'מכלול הארמון בתוך העיר העתיקה, עם חצרות, מסגד ומאוזוליאום. ההסבר במקום מסודר וקל לעבור אותו לבד.', x: 28, y: 56, cat: 'att' },
       { id: 'gobustan', photo: '', name: 'גובוסטן', area: 'מחוץ לעיר', dur: 'חצי יום', tags: ['היסטוריה', 'טיול יום'], note: 'שמורת ציורי סלע עתיקים דרומית לבאקו. נוסעים לשם בדרך כלל כטיול מודרך של חצי יום, לעיתים בשילוב הרי הבוץ.', x: 12, y: 86, cat: 'att' }
     ],
     restaurants: [
-      { id: 'shirvanshah', icon: 'restaurant', photo: 'assets/photos/maiden-tower.png', photoNote: 'אזור העיר העתיקה · להחליף בתמונת המסעדה', name: 'Shirvanshah Museum Restaurant', meta: 'מטבח אזרבייג׳ני · מרכז · טווח בינוני-גבוה', note: 'מסעדה עם אוסף חפצים מקומי, מתאימה לארוחה אחת "מסודרת" בטיול. כדאי להזמין מקום מראש.', x: 52, y: 48, cat: 'rest' },
-      { id: 'dolma', icon: 'ramen_dining', photo: 'assets/photos/nizami-street.png', photoNote: 'אזור נזאמי · להחליף בתמונת המסעדה', name: 'Dolma', meta: 'מטבח מקומי · מרכז · טווח בינוני', note: 'אופציה נוחה לטעימה ראשונה של דולמה ומרקים מקומיים במרכז העיר.', x: 50, y: 60, cat: 'rest' },
-      { id: 'nakhchivan', icon: 'outdoor_grill', photo: 'assets/photos/port-baku-mall.png', photoNote: 'אזור פורט באקו · להחליף בתמונת המסעדה', name: 'Nakhchivan', meta: 'מנגל ומטבח מקומי · מרכז · בינוני', note: 'מתאים לארוחה משפחתית עם מנות לשיתוף. כשרות אינה מסומנת ללא אימות.', x: 56, y: 64, cat: 'rest' }
+      { id: 'shirvanshah', icon: 'restaurant', photo: 'assets/photos/maiden-tower.webp', photoNote: 'אזור העיר העתיקה · להחליף בתמונת המסעדה', name: 'Shirvanshah Museum Restaurant', meta: 'מטבח אזרבייג׳ני · מרכז · טווח בינוני-גבוה', note: 'מסעדה עם אוסף חפצים מקומי, מתאימה לארוחה אחת "מסודרת" בטיול. כדאי להזמין מקום מראש.', x: 52, y: 48, cat: 'rest' },
+      { id: 'dolma', icon: 'ramen_dining', photo: 'assets/photos/nizami-street.webp', photoNote: 'אזור נזאמי · להחליף בתמונת המסעדה', name: 'Dolma', meta: 'מטבח מקומי · מרכז · טווח בינוני', note: 'אופציה נוחה לטעימה ראשונה של דולמה ומרקים מקומיים במרכז העיר.', x: 50, y: 60, cat: 'rest' },
+      { id: 'nakhchivan', icon: 'outdoor_grill', photo: 'assets/photos/port-baku-mall.webp', photoNote: 'אזור פורט באקו · להחליף בתמונת המסעדה', name: 'Nakhchivan', meta: 'מנגל ומטבח מקומי · מרכז · בינוני', note: 'מתאים לארוחה משפחתית עם מנות לשיתוף. כשרות אינה מסומנת ללא אימות.', x: 56, y: 64, cat: 'rest' }
     ],
     hotels: [
       { id: 'h1', name: 'Fairmont Baku', meta: 'מגדלי הלהבה · 5 כוכבים', x: 41, y: 41, cat: 'hotel' },
@@ -900,14 +900,14 @@ class Component extends DCLogic {
       { days: '5', title: 'חמישה ימים כולל הרים', text: 'באקו, יום בגבאלה או שאהדאג ולינה מחוץ לעיר.', meta: 'חברים · קצב אינטנסיבי' }
     ],
     hotels: [
-      { name: 'Fairmont Baku', stars: '★★★★★', area: 'מגדלי הלהבה · סבאיל', photo: 'assets/photos/flame-towers-day.png', photoNote: '', text: 'נוף פתוח על המפרץ וספא מקורה. מתאים לזוגות ולנוסעים עסקיים; פחות למי שרוצה לצאת ולהיכנס ברגל כל היום.', tags: ['לזוגות', 'ספא ובריכה', 'נוף'], walk: 'למרכז: נסיעה קצרה' },
+      { name: 'Fairmont Baku', stars: '★★★★★', area: 'מגדלי הלהבה · סבאיל', photo: 'assets/photos/flame-towers-day.webp', photoNote: '', text: 'נוף פתוח על המפרץ וספא מקורה. מתאים לזוגות ולנוסעים עסקיים; פחות למי שרוצה לצאת ולהיכנס ברגל כל היום.', tags: ['לזוגות', 'ספא ובריכה', 'נוף'], walk: 'למרכז: נסיעה קצרה' },
       { name: 'Four Seasons Baku', stars: '★★★★★', area: 'קצה העיר העתיקה', photo: '', photoNote: 'photo · hotel · נדרשת תמונה', text: 'המיקום הוא היתרון: העיר העתיקה, הטיילת וכיכר המזרקות במרחק הליכה. בחירה טובה לביקור ראשון קצר.', tags: ['מיקום מרכזי', 'לביקור ראשון', 'יוקרה'], walk: 'העיר העתיקה: 5 דק׳' },
-      { name: 'JW Marriott Absheron', stars: '★★★★★', area: 'מרכז · מול הטיילת', photo: 'assets/photos/skyline-dusk.png', photoNote: '', text: 'מרכזי מאוד, עם בריכה וחדרים משפחתיים. הכי נוח למשפחות שרוצות לחזור למלון באמצע היום.', tags: ['למשפחות', 'בריכה', 'מול הטיילת'], walk: 'הטיילת: 3 דק׳' }
+      { name: 'JW Marriott Absheron', stars: '★★★★★', area: 'מרכז · מול הטיילת', photo: 'assets/photos/skyline-dusk.webp', photoNote: '', text: 'מרכזי מאוד, עם בריכה וחדרים משפחתיים. הכי נוח למשפחות שרוצות לחזור למלון באמצע היום.', tags: ['למשפחות', 'בריכה', 'מול הטיילת'], walk: 'הטיילת: 3 דק׳' }
     ],
     areas: [
-      { name: 'העיר העתיקה', photo: 'assets/photos/maiden-tower.png', text: 'הליכתי, אטמוספרי ומרוכז. מתאים לביקור ראשון ולמי שרוצה לצאת מהמלון ישר לאתרים.', levels: [{ label: 'קרוב לאתרים', pct: 95 }, { label: 'אוכל בסביבה', pct: 70 }, { label: 'שקט בלילה', pct: 60 }] },
-      { name: 'נזאמי וכיכר המזרקות', photo: 'assets/photos/nizami-street.png', text: 'מרכז מסחרי וחיי רחוב. הרבה מסעדות ובתי קפה, ומרחק הליכה גם לעיר העתיקה וגם לטיילת.', levels: [{ label: 'קרוב לאתרים', pct: 80 }, { label: 'אוכל בסביבה', pct: 95 }, { label: 'שקט בלילה', pct: 40 }] },
-      { name: 'הטיילת ופורט באקו', photo: 'assets/photos/port-baku-mall.png', text: 'נוף לים, מלונות חדשים יותר וקניות. פחות אווירה היסטורית, יותר נוחות ומודרניות.', levels: [{ label: 'קרוב לאתרים', pct: 65 }, { label: 'אוכל בסביבה', pct: 75 }, { label: 'שקט בלילה', pct: 75 }] }
+      { name: 'העיר העתיקה', photo: 'assets/photos/maiden-tower.webp', text: 'הליכתי, אטמוספרי ומרוכז. מתאים לביקור ראשון ולמי שרוצה לצאת מהמלון ישר לאתרים.', levels: [{ label: 'קרוב לאתרים', pct: 95 }, { label: 'אוכל בסביבה', pct: 70 }, { label: 'שקט בלילה', pct: 60 }] },
+      { name: 'נזאמי וכיכר המזרקות', photo: 'assets/photos/nizami-street.webp', text: 'מרכז מסחרי וחיי רחוב. הרבה מסעדות ובתי קפה, ומרחק הליכה גם לעיר העתיקה וגם לטיילת.', levels: [{ label: 'קרוב לאתרים', pct: 80 }, { label: 'אוכל בסביבה', pct: 95 }, { label: 'שקט בלילה', pct: 40 }] },
+      { name: 'הטיילת ופורט באקו', photo: 'assets/photos/port-baku-mall.webp', text: 'נוף לים, מלונות חדשים יותר וקניות. פחות אווירה היסטורית, יותר נוחות ומודרניות.', levels: [{ label: 'קרוב לאתרים', pct: 65 }, { label: 'אוכל בסביבה', pct: 75 }, { label: 'שקט בלילה', pct: 75 }] }
     ],
     destinations: [
       { name: 'גובוסטן', note: 'ציורי סלע עתיקים והרי בוץ באזור אחד.', meta: 'דרומית לבאקו · חצי יום' },
@@ -924,9 +924,9 @@ class Component extends DCLogic {
       { title: 'בטיחות', icon: 'shield', text: 'מרכז העיר נוח להתמצאות ולהליכה גם בשעות הערב.', detail: 'מעבר לשמירה על היגיון בסיסי, אין הנחיות חריגות למטייל. עדכונים ביטחוניים ותעופתיים נבדקים מול גורמים רשמיים.' }
     ],
     magazine: [
-      { cat: 'מסלולים', photo: 'assets/photos/skyline-cloudy.png', title: 'שלושה ימים בבאקו בלי לרוץ', text: 'איך מחלקים את העיר לשלושה ימים לפי גיאוגרפיה, ולא לפי רשימת אטרקציות.' },
-      { cat: 'אוכל', photo: 'assets/photos/central-park.png', title: 'מה מזמינים במסעדה אזרבייג׳נית', text: 'מנגל, דולמה, מרקים ולחם — ומה כדאי לדעת על כשרות בבאקו.' },
-      { cat: 'טיפים', photo: 'assets/photos/crystal-hall.png', title: 'טעויות של מטיילים בפעם הראשונה', text: 'בחירת אזור לינה לא נוחה, יותר מדי אטרקציות ביום, וזמני נסיעה שלא נלקחו בחשבון.' }
+      { cat: 'מסלולים', photo: 'assets/photos/skyline-cloudy.webp', title: 'שלושה ימים בבאקו בלי לרוץ', text: 'איך מחלקים את העיר לשלושה ימים לפי גיאוגרפיה, ולא לפי רשימת אטרקציות.' },
+      { cat: 'אוכל', photo: 'assets/photos/central-park.webp', title: 'מה מזמינים במסעדה אזרבייג׳נית', text: 'מנגל, דולמה, מרקים ולחם — ומה כדאי לדעת על כשרות בבאקו.' },
+      { cat: 'טיפים', photo: 'assets/photos/crystal-hall.webp', title: 'טעויות של מטיילים בפעם הראשונה', text: 'בחירת אזור לינה לא נוחה, יותר מדי אטרקציות ביום, וזמני נסיעה שלא נלקחו בחשבון.' }
     ],
     reLinks: ['שוק הנדל"ן בבאקו', 'תהליך רכישה לזרים', 'מיסוי ועלויות', 'אזורים', 'שכירות', 'רכישה על הנייר'],
     reProjects: [
@@ -989,13 +989,13 @@ class Component extends DCLogic {
   };
 
   ITIN = [
-    { days: 1, name: 'יום אחד בבאקו', meta: '1 יום · עצירת ביניים', text: 'מה אפשר להספיק בין טיסות, בלי לרוץ בין אזורים.', photo: 'assets/photos/crystal-hall.png' },
-    { days: 2, name: 'סוף שבוע בבאקו', meta: '2 ימים · זוגות · קצב רגוע', text: 'העיר העתיקה, הטיילת ומרכז העיר, בלי יציאה מהעיר.', photo: 'assets/photos/nizami-street.png' },
-    { days: 3, name: 'שלושה ימים קלאסיים', meta: '3 ימים · פעם ראשונה · רגיל', text: 'הליבה ההיסטורית, באקו המודרנית ויום גמיש בסוף.', photo: 'assets/photos/maiden-tower.png', badge: 'מומלץ' },
-    { days: 3, name: 'מסלול משפחתי', meta: '3 ימים · משפחות · רגוע', text: 'חזרה למלון באמצע היום, שתי אטרקציות מקורות וטיילת בערב.', photo: 'assets/photos/central-park.png' },
+    { days: 1, name: 'יום אחד בבאקו', meta: '1 יום · עצירת ביניים', text: 'מה אפשר להספיק בין טיסות, בלי לרוץ בין אזורים.', photo: 'assets/photos/crystal-hall.webp' },
+    { days: 2, name: 'סוף שבוע בבאקו', meta: '2 ימים · זוגות · קצב רגוע', text: 'העיר העתיקה, הטיילת ומרכז העיר, בלי יציאה מהעיר.', photo: 'assets/photos/nizami-street.webp' },
+    { days: 3, name: 'שלושה ימים קלאסיים', meta: '3 ימים · פעם ראשונה · רגיל', text: 'הליבה ההיסטורית, באקו המודרנית ויום גמיש בסוף.', photo: 'assets/photos/maiden-tower.webp', badge: 'מומלץ' },
+    { days: 3, name: 'מסלול משפחתי', meta: '3 ימים · משפחות · רגוע', text: 'חזרה למלון באמצע היום, שתי אטרקציות מקורות וטיילת בערב.', photo: 'assets/photos/central-park.webp' },
     { days: 3, name: 'באקו בתקציב', meta: '3 ימים · תקציב · קצב רגיל', text: 'אטרקציות חינמיות, מטרו ואוכל מקומי. מסלול שנבנה סביב מה לא לשלם עליו.', photoNote: 'photo · itinerary · נדרשת תמונה' },
     { days: 3, name: 'באקו בחורף', meta: '3 ימים · זוגות · רגוע', text: 'מסלול שמניח רוח וגשם: אטרקציות מקורות, חלופה לכל יום ופחות טיילת.', photoNote: 'photo · itinerary · נדרשת תמונה' },
-    { days: 4, name: 'ארבעה ימים עם יום מחוץ לעיר', meta: '4 ימים · זוגות ומשפחות', text: 'שלושה ימים בעיר ויום לגובוסטן או לחצי האי אבשרון.', photo: 'assets/photos/skyline-cloudy.png' },
+    { days: 4, name: 'ארבעה ימים עם יום מחוץ לעיר', meta: '4 ימים · זוגות ומשפחות', text: 'שלושה ימים בעיר ויום לגובוסטן או לחצי האי אבשרון.', photo: 'assets/photos/skyline-cloudy.webp' },
     { days: 5, name: 'חמישה ימים כולל הרים', meta: '5 ימים · חברים · אינטנסיבי', text: 'באקו, יום בגבאלה או שאהדאג ולינה מחוץ לעיר.', photoNote: 'photo · mountains · נדרשת תמונה' },
     { days: 7, name: 'שבוע באזרבייג׳ן', meta: '7 ימים · אינטנסיבי · כולל צפון', text: 'באקו, גבאלה ושקי, עם שתי לינות מחוץ לעיר. למי שרוצה לראות מדינה ולא עיר.', photoNote: 'photo · itinerary · נדרשת תמונה' }
   ];
