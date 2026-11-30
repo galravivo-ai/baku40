@@ -452,6 +452,17 @@ const block = z.discriminatedUnion("type", [
   z.object({ type: z.literal("steps"), items: z.array(z.object({ title: text, text })) }),
   // Counts computed from the content files (never typed by hand).
   z.object({ type: z.literal("liveStats") }),
+  // Lead form posted client-side to Web3Forms (components/ContactForm.tsx).
+  z.object({
+    type: z.literal("contactForm"),
+    title: text.optional(),
+    intro: text.optional(),
+    topics: z.array(text).optional(),
+    subject: text.optional(),
+    context: text.optional(),
+    submitLabel: text.optional(),
+    askPhone: z.boolean().optional(),
+  }),
   z.object({
     type: z.literal("stops"),
     items: z.array(

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getAttractionsPage, getCollection } from "@/lib/content";
 import type { Block } from "@/lib/schema";
 import { Photo } from "../Photo";
+import { ContactForm } from "../ContactForm";
 
 
 function A({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) {
@@ -168,6 +169,14 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
                 ))}
               </ol>
             );
+          case "contactForm": {
+            const { type: _t, ...rest } = b;
+            return (
+              <div key={i} className="ed-block">
+                <ContactForm {...rest} />
+              </div>
+            );
+          }
           case "liveStats": {
             const stats = [
               { value: getAttractionsPage().items.length, label: "אטרקציות במאגר", href: "/attractions/" },
