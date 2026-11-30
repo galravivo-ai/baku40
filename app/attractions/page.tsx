@@ -81,6 +81,7 @@ export default function AttractionsPage() {
           searchPlaceholder={page.searchPlaceholder}
           sort={page.sort}
           countText={page.count.replace(/^\d+/, String(page.items.length))}
+          priorityFirst
         />
       </div>
 

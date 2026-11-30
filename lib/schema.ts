@@ -179,6 +179,9 @@ export const areasSchema = z.object({
       name: text.min(1),
       url: text.min(1),
       subtitle: text.optional(),
+      // The district this area belongs to (e.g. the Old City is in Sabail):
+      // hotels and attractions are linked across the two.
+      partOf: text.optional(),
       heroPhoto: text.optional(),
       heroPhotoAlt: text.optional(),
       fits: paragraphsBlock.optional(),

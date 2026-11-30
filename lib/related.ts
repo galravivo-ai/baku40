@@ -1,19 +1,34 @@
 import "server-only";
-import { getAttractionsPage, getCollection, getEditorialPages } from "./content";
+import { getAreas, getAttractionsPage, getCollection, getEditorialPages } from "./content";
 
 // Internal links between hotels, attractions, areas and itineraries, built
 // only from relations already in the content files (areaSlug, stop names).
 
-/** Attractions whose record has the given areaSlug and a page of their own. */
-export function attractionsInArea(areaSlug: string | null | undefined, exceptHref?: string) {
-  if (!areaSlug) return [];
-  return getAttractionsPage().items.filter((a) => a.areaSlug === areaSlug && a.href && a.href !== exceptHref);
+/**
+ * The area itself first, then the areas linked to it by `partOf` in
+ * areas.json (the district it belongs to, or the areas inside it).
+ */
+function areaFamily(areaSlug: string, withParent = true): string[] {
+  const areas = getAreas();
+  const parent = areas.find((a) => a.slug === areaSlug)?.partOf;
+  const children = areas.filter((a) => a.partOf === areaSlug).map((a) => a.slug);
+  return [areaSlug, ...children, ...(parent && withParent ? [parent] : [])];
 }
 
-/** Hotels with a page of their own in the given area. */
+function byArea<T extends { areaSlug?: string | null }>(items: T[], areaSlug: string, withParent = true): T[] {
+  return areaFamily(areaSlug, withParent).flatMap((slug) => items.filter((i) => i.areaSlug === slug));
+}
+
+/** Attractions with a page of their own in the area (then its district / sub-areas). */
+export function attractionsInArea(areaSlug: string | null | undefined, exceptHref?: string, withParent = true) {
+  if (!areaSlug) return [];
+  return byArea(getAttractionsPage().items, areaSlug, withParent).filter((a) => a.href && a.href !== exceptHref);
+}
+
+/** Hotels with a page of their own in the area (then its district / sub-areas). */
 export function hotelsInArea(areaSlug: string | null | undefined) {
   if (!areaSlug) return [];
-  return getCollection("hotels").items.filter((h) => h.url && h.areaSlug === areaSlug);
+  return byArea(getCollection("hotels").items, areaSlug).filter((h) => h.url);
 }
 
 /**
@@ -36,8 +51,17 @@ export function itinerariesWith(name: string) {
 
 /** The attraction page for a stop name, when an attraction's name appears in it. */
 export function attractionForStop(stopName: string) {
-  // Longest name first, so "מגדלי הלהבה" wins over a shorter overlapping name.
-  return [...getAttractionsPage().items]
-    .sort((a, b) => b.name.length - a.name.length)
-    .find((a) => a.href && stopKeys(a.name).some((k) => stopName.includes(k)));
+  // A full-name match beats a short-name match ("הפוניקולר לפארק ההר" is the
+  // funicular, not Highland Park); among equals, the longest name wins.
+  let best: { item: ReturnType<typeof getAttractionsPage>["items"][number]; score: number } | undefined;
+  for (const item of getAttractionsPage().items) {
+    if (!item.href) continue;
+    const score = stopName.includes(item.name)
+      ? 1000 + item.name.length
+      : stopKeys(item.name).some((k) => stopName.includes(k))
+        ? item.name.length
+        : 0;
+    if (score && (!best || score > best.score)) best = { item, score };
+  }
+  return best?.item;
 }

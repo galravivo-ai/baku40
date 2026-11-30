@@ -65,7 +65,8 @@ export default async function AreaPage({ params }: Props) {
       })),
     });
   };
-  const areaAttractions = attractionsInArea(area.slug);
+  // Area pages list only the area and the areas inside it, not its district.
+  const areaAttractions = attractionsInArea(area.slug, undefined, false);
   if (editorial("אטרקציות")) {
     fromEditorial("אטרקציות");
     // Editorial items get the attraction's page when its name matches one.

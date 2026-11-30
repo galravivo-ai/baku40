@@ -29,6 +29,7 @@
       "slug": "old-city",
       "name": "העיר העתיקה (איצ׳רי שהר)",
       "url": "/areas/old-city/",
+      "partOf": "sabail",
       "subtitle": "Icherisheher · הליבה ההיסטורית של באקו, מוקפת חומה והליכתית לחלוטין",
       "heroPhoto": "assets/photos/maiden-tower.webp",
       "heroPhotoAlt": "מגדל הבתולה בעיר העתיקה",
@@ -360,6 +361,7 @@
       "slug": "boulevard",
       "name": "הטיילת",
       "url": "/areas/boulevard/",
+      "partOf": "sabail",
       "subtitle": "Bulvar · הטיילת לאורך הים הכספי, מהעיר העתיקה ועד כיכר הדגל",
       "fits": {
         "title": "למי האזור מתאים?",

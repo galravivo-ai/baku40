@@ -101,6 +101,7 @@ export function CollectionPage({ collectionKey }: { collectionKey: CollectionKey
           searchPlaceholder={c.searchPlaceholder}
           sort={c.sort}
           countText={countText(c)}
+          priorityFirst={!hero}
         />
       </div>
 

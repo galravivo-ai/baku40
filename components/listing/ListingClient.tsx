@@ -12,6 +12,8 @@ type Props = {
   searchPlaceholder: string;
   sort: string;
   countText: string;
+  /** Load the first card eagerly: it is the LCP on pages without a hero image. */
+  priorityFirst?: boolean;
 };
 
 // Filter state lives in the query string (?f=…&q=…) so a filtered view can be
@@ -63,7 +65,7 @@ function Chips({
   );
 }
 
-export function ListingClient({ cards, groups, searchPlaceholder, sort, countText }: Props) {
+export function ListingClient({ cards, groups, searchPlaceholder, sort, countText, priorityFirst = false }: Props) {
   const [selected, setSelected] = useState<Set<string>>(() => new Set());
   const [q, setQ] = useState("");
   const [sheet, setSheet] = useState(false);
@@ -140,8 +142,8 @@ export function ListingClient({ cards, groups, searchPlaceholder, sort, countTex
         <div className="listing-results">
           {visible.length > 0 ? (
             <div className="card-grid">
-              {visible.map((card) => (
-                <Card key={card.id} card={card} />
+              {visible.map((card, i) => (
+                <Card key={card.id} card={card} priority={priorityFirst && i === 0} />
               ))}
             </div>
           ) : (
