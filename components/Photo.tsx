@@ -35,7 +35,16 @@ export function Photo({
   }
   return (
     <>
-      <Image className={className} src={info.src} alt={info.alt} fill sizes={sizes} priority={priority} />
+      <Image
+        className={className}
+        src={info.src}
+        alt={info.alt}
+        // alt="" means the photo only decorates a card whose title says the same.
+        aria-hidden={info.alt === "" ? true : undefined}
+        fill
+        sizes={sizes}
+        priority={priority}
+      />
       {showTags && info.isRendering && <span className="photo-tag photo-tag--corner">הדמיה, לא צילום</span>}
       {showTags && info.credit && <span className="photo-tag photo-tag--corner">צילום: {info.credit}</span>}
     </>

@@ -30,7 +30,7 @@
       "name": "העיר העתיקה (איצ׳רי שהר)",
       "url": "/areas/old-city/",
       "subtitle": "Icherisheher · הליבה ההיסטורית של באקו, מוקפת חומה והליכתית לחלוטין",
-      "heroPhoto": "assets/photos/maiden-tower.png",
+      "heroPhoto": "assets/photos/maiden-tower.webp",
       "heroPhotoAlt": "מגדל הבתולה בעיר העתיקה",
       "fits": {
         "title": "למי האזור מתאים?",
@@ -82,7 +82,7 @@
             {
               "name": "מגדל הבתולה",
               "meta": "40 דקות · תצפית",
-              "photo": "assets/photos/maiden-tower.png",
+              "photo": "assets/photos/maiden-tower.webp",
               "photoAlt": "מגדל הבתולה"
             },
             {
@@ -94,7 +94,7 @@
             {
               "name": "מסגד ג׳ומא",
               "meta": "20 דקות · לבוש צנוע",
-              "photo": "assets/photos/heydar-mosque.png",
+              "photo": "assets/photos/heydar-mosque.webp",
               "photoAlt": "מסגד בבאקו"
             }
           ]

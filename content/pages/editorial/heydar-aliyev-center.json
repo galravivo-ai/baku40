@@ -13,19 +13,19 @@
   ],
   "images": [
     {
-      "photo": "assets/photos/heydar-center-plaza.png",
+      "photo": "assets/photos/heydar-center-plaza.webp",
       "alt": "מרכז היידר אלייב"
     },
     {
-      "photo": "assets/photos/heydar-center.png",
+      "photo": "assets/photos/heydar-center.webp",
       "alt": "מרכז היידר אלייב"
     },
     {
-      "photo": "assets/photos/central-park.png",
+      "photo": "assets/photos/central-park.webp",
       "alt": "הפארק הסמוך"
     },
     {
-      "photo": "assets/photos/skyline-cloudy.png",
+      "photo": "assets/photos/skyline-cloudy.webp",
       "alt": "קו הרקיע של באקו"
     }
   ],

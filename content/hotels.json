@@ -4,7 +4,7 @@
   "url": "/hotels/",
   "h1": "מלונות בבאקו",
   "crumbs": "דף הבית ← מלונות",
-  "intro": "קודם בוחרים אזור, אחר כך מלון. לכל מלון מצוין למי הוא מתאים, מה היתרון של המיקום ומה השיקולים. מחירים מופיעים באתר ההזמנות ולא כאן.",
+  "intro": "במלונות בבאקו קודם בוחרים אזור, ואחר כך מלון. לכל מלון מצוין למי הוא מתאים, מה היתרון של המיקום ומה השיקולים. מחירים מופיעים באתר ההזמנות ולא כאן.",
   "searchPlaceholder": "חיפוש מלון או אזור",
   "sort": "מומלץ",
   "count": "28 מלונות במאגר",
@@ -57,7 +57,7 @@
   ],
   "seo": {
     "metaTitle": "מלונות בבאקו: 28 מלונות מומלצים לפי אזור | Baku40",
-    "metaDescription": "המלונות הפופולריים בבאקו לפי מספר חוות דעת, עם אזור, דירוג ומה מתאים למי: מהעיר העתיקה ועד הטיילת. נבדק מול Booking. שמות המלונות בעברית ובאנגלית.",
+    "metaDescription": "מלונות בבאקו לפי מספר חוות דעת, עם אזור, דירוג ומה מתאים למי: מהעיר העתיקה ועד הטיילת. נבדק מול Booking. שמות המלונות בעברית ובאנגלית.",
     "canonical": "/hotels/",
     "ogImage": "",
     "ogImageAlt": "מלונות בבאקו",
@@ -94,7 +94,7 @@
       "url": "/hotels/courtyard-by-marriott-baku/",
       "area": "נסימי",
       "seo": {
-        "metaTitle": "קורטיארד בי מריוט באקו (Courtyard by Marriott Baku) · 4 כוכבים בנסימי | Baku40",
+        "metaTitle": "קורטיארד בי מריוט באקו · 4 כוכבים בנסימי | Baku40",
         "metaDescription": "קורטיארד בי מריוט באקו (Courtyard by Marriott Baku), מלון 4 כוכבים בנסימי, באקו. מיקום מרכזי עם סטנדרט רשת. פתרון בטוח לנסיעת עבודה קצרה. ציון 9.0…",
         "schemaType": "Hotel",
         "noindex": false
@@ -155,7 +155,7 @@
       "url": "/hotels/baku-marriott-hotel-boulevard/",
       "area": "באקו הלבנה",
       "seo": {
-        "metaTitle": "מריוט בולוואר באקו (Baku Marriott Hotel Boulevard) · 5 כוכבים בבאקו הלבנה | Baku40",
+        "metaTitle": "מריוט בולוואר באקו · 5 כוכבים בבאקו הלבנה | Baku40",
         "metaDescription": "מריוט בולוואר באקו (Baku Marriott Hotel Boulevard), מלון 5 כוכבים בבאקו הלבנה, באקו. מהגדולים בעיר, רוב החדרים עם נוף לים. ספא וחניה חינם. רחוק יותר…",
         "schemaType": "Hotel",
         "noindex": false
@@ -275,7 +275,7 @@
       "url": "/hotels/sheraton-baku-intourist/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "שרתון באקו אינטוריסט (Sheraton Baku Intourist) · 5 כוכבים בסבאיל | Baku40",
+        "metaTitle": "שרתון באקו אינטוריסט · 5 כוכבים בסבאיל | Baku40",
         "metaDescription": "שרתון באקו אינטוריסט (Sheraton Baku Intourist), מלון 5 כוכבים בסבאיל, באקו. מלון שנבנה מחדש במקום אינטוריסט הוותיק, על הטיילת. ספא וחדרים לים, בלי בריכה.",
         "schemaType": "Hotel",
         "noindex": false
@@ -336,7 +336,7 @@
       "url": "/hotels/the-merchant-baku/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "דה מרצ׳נט באקו (The Merchant Baku) · 4 כוכבים בסבאיל | Baku40",
+        "metaTitle": "דה מרצ׳נט באקו (The Merchant Baku) · 4 כוכבים בסבאיל",
         "metaDescription": "דה מרצ׳נט באקו (The Merchant Baku), מלון 4 כוכבים בסבאיל, באקו. הציון הגבוה ברשימה (9.5). כ‑350 מ׳ מהמרכז, ארוחת בוקר מוצעת. 2,278 חוות דעת ב‑Booking.",
         "schemaType": "Hotel",
         "noindex": false
@@ -446,7 +446,7 @@
       "text": "בתוך מגדלי הלהבה עצמם, ולכן הנוף הוא הסיבה לבחור בו. ספא ובריכה מקורה. החזרה מהעיר היא בעלייה.",
       "foot": "למרכז: נסיעה קצרה",
       "badge": "",
-      "photo": "assets/photos/flame-towers-day.png",
+      "photo": "assets/photos/flame-towers-day.webp",
       "photoNote": "אזור · להחליף בתמונת המלון",
       "verify": "אומת חלקית · Booking 23.9.2026 · 5★ לפי הצהרת המלון · ציון 8.7 (1,699 חוות דעת)",
       "icon": "local_taxi",
@@ -458,7 +458,7 @@
       "url": "/hotels/fairmont-baku-flame-towers/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "פיירמונט באקו מגדלי הלהבה (Fairmont Baku Flame Towers) · 5 כוכבים בסבאיל | Baku40",
+        "metaTitle": "פיירמונט באקו מגדלי הלהבה · 5 כוכבים בסבאיל | Baku40",
         "metaDescription": "פיירמונט באקו מגדלי הלהבה (Fairmont Baku Flame Towers), מלון 5 כוכבים בסבאיל, באקו. בתוך מגדלי הלהבה עצמם, ולכן הנוף הוא הסיבה לבחור בו. ספא ובריכה…",
         "schemaType": "Hotel",
         "noindex": false
@@ -519,7 +519,7 @@
       "url": "/hotels/promenade-hotel-baku/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "מלון פרומנד באקו (Promenade Hotel Baku) · 3 כוכבים בסבאיל | Baku40",
+        "metaTitle": "מלון פרומנד באקו (Promenade Hotel Baku) · 3 כוכבים בסבאיל",
         "metaDescription": "מלון פרומנד באקו (Promenade Hotel Baku), מלון 3 כוכבים בסבאיל, באקו. בתוך העיר העתיקה או בסמוך לה. גישה עם מזוודות בסמטאות: שווה לברר. ציון 8.5…",
         "schemaType": "Hotel",
         "noindex": false
@@ -576,7 +576,7 @@
       "url": "/hotels/midtown-hotel-baku/",
       "area": "נסימי",
       "seo": {
-        "metaTitle": "מלון מידטאון באקו (Midtown Hotel Baku) · 4 כוכבים בנסימי | Baku40",
+        "metaTitle": "מלון מידטאון באקו (Midtown Hotel Baku) · 4 כוכבים בנסימי",
         "metaDescription": "מלון מידטאון באקו (Midtown Hotel Baku), מלון 4 כוכבים בנסימי, באקו. מחוץ לליבה התיירית, מחיר נמוך. דורש מונית לכל יציאה. ציון 9.5 ב‑Booking (1,459 חוות…",
         "schemaType": "Hotel",
         "noindex": false
@@ -635,7 +635,7 @@
       "url": "/hotels/grand-midway-hotel/",
       "area": "נסימי",
       "seo": {
-        "metaTitle": "מלון גרנד מידוויי (Grand Midway Hotel) · 3 כוכבים בנסימי | Baku40",
+        "metaTitle": "מלון גרנד מידוויי (Grand Midway Hotel) · 3 כוכבים בנסימי",
         "metaDescription": "מלון גרנד מידוויי (Grand Midway Hotel), מלון 3 כוכבים בנסימי, באקו. כ‑300 מ׳ מהמרכז, ארוחת בוקר מוצעת. ציון 8.7 במחיר של 3 כוכבים. 1,340 חוות דעת…",
         "schemaType": "Hotel",
         "noindex": false
@@ -694,7 +694,7 @@
       "url": "/hotels/shah-palace-luxury-museum-hotel/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "מלון שאה פאלאס (Shah Palace Luxury Museum Hotel) · 4 כוכבים בסבאיל | Baku40",
+        "metaTitle": "מלון שאה פאלאס · 4 כוכבים בסבאיל | Baku40",
         "metaDescription": "מלון שאה פאלאס (Shah Palace Luxury Museum Hotel), מלון 4 כוכבים בסבאיל, באקו. כ‑350 מ׳ מהמרכז, ארוחת בוקר מוצעת. מלון בוטיק שמציג את עצמו כמלון־מוזיאון.",
         "schemaType": "Hotel",
         "noindex": false
@@ -814,7 +814,7 @@
       "url": "/hotels/theatrum-hotel-baku/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "מלון תיאטרום באקו (Theatrum Hotel Baku) · 4 כוכבים בסבאיל | Baku40",
+        "metaTitle": "מלון תיאטרום באקו (Theatrum Hotel Baku) · 4 כוכבים בסבאיל",
         "metaDescription": "מלון תיאטרום באקו (Theatrum Hotel Baku), מלון 4 כוכבים בסבאיל, באקו. כ‑350 מ׳ מהמרכז, ארוחת בוקר מוצעת. ציון 8.2. 1,286 חוות דעת ב‑Booking.",
         "schemaType": "Hotel",
         "noindex": false
@@ -872,7 +872,7 @@
       "url": "/hotels/intercontinental-baku/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "אינטרקונטיננטל באקו (InterContinental Baku) · 5 כוכבים בסבאיל | Baku40",
+        "metaTitle": "אינטרקונטיננטל באקו · 5 כוכבים בסבאיל | Baku40",
         "metaDescription": "אינטרקונטיננטל באקו (InterContinental Baku), מלון 5 כוכבים בסבאיל, באקו. רשת בינלאומית במרכז העסקי. סטנדרט צפוי, קהל עסקי. ציון 9.0 ב‑Booking (1,149 חוות…",
         "schemaType": "Hotel",
         "noindex": false
@@ -992,7 +992,7 @@
       "url": "/hotels/jw-marriott-absheron-baku/",
       "area": "נסימי",
       "seo": {
-        "metaTitle": "ג׳יי. וו. מריוט אבשרון באקו (JW Marriott Absheron Baku) · 5 כוכבים בנסימי | Baku40",
+        "metaTitle": "ג׳יי. וו. מריוט אבשרון באקו · 5 כוכבים בנסימי | Baku40",
         "metaDescription": "ג׳יי. וו. מריוט אבשרון באקו (JW Marriott Absheron Baku), מלון 5 כוכבים בנסימי, באקו. מרכזי מאוד, עם בריכה וחדרים משפחתיים. נוח לחזור למלון באמצע היום.",
         "schemaType": "Hotel",
         "noindex": false
@@ -1052,7 +1052,7 @@
       "url": "/hotels/hyatt-regency-baku/",
       "area": "יאסאמאל",
       "seo": {
-        "metaTitle": "הייאט ריג׳נסי באקו (Hyatt Regency Baku) · 5 כוכבים ביאסאמאל | Baku40",
+        "metaTitle": "הייאט ריג׳נסי באקו (Hyatt Regency Baku) · 5 כוכבים ביאסאמאל",
         "metaDescription": "הייאט ריג׳נסי באקו (Hyatt Regency Baku), מלון 5 כוכבים ביאסאמאל, באקו. מכלול מלונאי מחוץ לליבה ההיסטורית. נוח לעסקים ולשהייה ארוכה; יציאה לאתרים דורשת…",
         "schemaType": "Hotel",
         "noindex": false
@@ -1233,7 +1233,7 @@
       "url": "/hotels/art-gallery-hotel-baku/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "מלון ארט גלרי באקו (Art Gallery Hotel Baku) · 4 כוכבים בסבאיל | Baku40",
+        "metaTitle": "מלון ארט גלרי באקו · 4 כוכבים בסבאיל | Baku40",
         "metaDescription": "מלון ארט גלרי באקו (Art Gallery Hotel Baku), מלון 4 כוכבים בסבאיל, באקו. מלון קטן עם אופי עיצובי. מעט חדרים. ציון 9.4 ב‑Booking (751 חוות דעת).",
         "schemaType": "Hotel",
         "noindex": false
@@ -1295,7 +1295,7 @@
       "url": "/hotels/grand-hotel-baku-central-park/",
       "area": "יאסאמאל",
       "seo": {
-        "metaTitle": "גרנד הוטל באקו סנטרל פארק (Grand Hotel Baku Central Park) · 3 כוכבים ביאסאמאל | Baku40",
+        "metaTitle": "גרנד הוטל באקו סנטרל פארק · 3 כוכבים ביאסאמאל | Baku40",
         "metaDescription": "גרנד הוטל באקו סנטרל פארק (Grand Hotel Baku Central Park), מלון 3 כוכבים ביאסאמאל, באקו. מול הפארק, חדרים גדולים. אזור שקט יחסית בערב. ציון 8.7 ב‑Booking…",
         "schemaType": "Hotel",
         "noindex": false
@@ -1417,7 +1417,7 @@
       "url": "/hotels/four-seasons-hotel-baku/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "פור סיזנס באקו (Four Seasons Hotel Baku) · 5 כוכבים בסבאיל | Baku40",
+        "metaTitle": "פור סיזנס באקו (Four Seasons Hotel Baku) · 5 כוכבים בסבאיל",
         "metaDescription": "פור סיזנס באקו (Four Seasons Hotel Baku), מלון 5 כוכבים בסבאיל, באקו. המיקום הוא היתרון: העיר העתיקה, הטיילת וכיכר המזרקות במרחק הליכה. מהיקרים בעיר.",
         "schemaType": "Hotel",
         "noindex": false
@@ -1481,7 +1481,7 @@
       "url": "/hotels/hilton-garden-inn-baku/",
       "area": "נסימי",
       "seo": {
-        "metaTitle": "הילטון גארדן אין באקו (Hilton Garden Inn Baku) · 4 כוכבים בנסימי | Baku40",
+        "metaTitle": "הילטון גארדן אין באקו · 4 כוכבים בנסימי | Baku40",
         "metaDescription": "הילטון גארדן אין באקו (Hilton Garden Inn Baku), מלון 4 כוכבים בנסימי, באקו. רשת במחיר נמוך מה‑Hilton הראשי. חדרים סטנדרטיים וצפויים. ציון 9.2 ב‑Booking…",
         "schemaType": "Hotel",
         "noindex": false
@@ -1540,7 +1540,7 @@
       "url": "/hotels/excelsior-hotel-and-spa-baku/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "מלון אקסלסיור באקו (Excelsior Hotel & Spa Baku) בסבאיל | Baku40",
+        "metaTitle": "מלון אקסלסיור באקו (Excelsior Hotel & Spa Baku) בסבאיל",
         "metaDescription": "מלון אקסלסיור באקו (Excelsior Hotel & Spa Baku), מלון בסבאיל, באקו. קרוב לטיילת, עם ספא. יוקרתי בסגנון קלאסי. ציון 7.6 ב‑Booking (602 חוות דעת).",
         "schemaType": "Hotel",
         "noindex": false
@@ -1721,7 +1721,7 @@
       "url": "/hotels/shirvanshah-hotel-baku/",
       "area": "סבאיל",
       "seo": {
-        "metaTitle": "מלון שירוואנשאה באקו (Shirvanshah Hotel Baku) בסבאיל | Baku40",
+        "metaTitle": "מלון שירוואנשאה באקו (Shirvanshah Hotel Baku) בסבאיל",
         "metaDescription": "מלון שירוואנשאה באקו (Shirvanshah Hotel Baku), מלון בסבאיל, באקו. מלון עם עיצוב מקומי מובהק. קטן יחסית לקטגוריה שלו. ציון 8.8 ב‑Booking (295 חוות דעת).",
         "schemaType": "Hotel",
         "noindex": false

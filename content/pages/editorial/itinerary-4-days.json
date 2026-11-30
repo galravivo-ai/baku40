@@ -59,7 +59,7 @@
           "text": "שני האתרים המרכזיים של העיר העתיקה, וביניהם הסמטאות שבתוך החומות.",
           "tip": "להגיע עם הפתיחה, לפני הקבוצות.",
           "move": "הליכה",
-          "photo": "assets/photos/maiden-tower.png",
+          "photo": "assets/photos/maiden-tower.webp",
           "alt": "מגדל הבתולה"
         },
         {
@@ -75,7 +75,7 @@
           "meta": "הטיילת · 2–3 שעות",
           "text": "הליכה לאורך המפרץ עד השקיעה. המוזיאון על הטיילת הוא העצירה המקורה של היום.",
           "move": "סיום יום",
-          "photo": "assets/photos/boulevard-wheel.png",
+          "photo": "assets/photos/boulevard-wheel.webp",
           "alt": "הטיילת"
         }
       ]
@@ -101,7 +101,7 @@
           "meta": "מרכז · שעה וחצי",
           "text": "הרחוב המרכזי בבוקר, כשהוא רגוע.",
           "move": "נסיעה 15 דק׳",
-          "photo": "assets/photos/nizami-street.png",
+          "photo": "assets/photos/nizami-street.webp",
           "alt": "רחוב נזאמי"
         },
         {
@@ -111,7 +111,7 @@
           "text": "הבניין של זהא חדיד ומוזיאונים בפנים.",
           "tip": "האזור סביב המרכז לא תיירותי, והמסעדות בו זולות יותר. מקום טוב לארוחת צהריים.",
           "move": "נסיעה 15 דק׳",
-          "photo": "assets/photos/heydar-center.png",
+          "photo": "assets/photos/heydar-center.webp",
           "alt": "מרכז היידר אלייב"
         },
         {
@@ -120,7 +120,7 @@
           "meta": "Dağüstü · שעה",
           "text": "התצפית על המפרץ המואר, אחרי החשכה.",
           "move": "סיום יום",
-          "photo": "assets/photos/flame-towers-red.png",
+          "photo": "assets/photos/flame-towers-red.webp",
           "alt": "מגדלי הלהבה"
         }
       ]

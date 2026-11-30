@@ -140,8 +140,8 @@ export function ListingClient({ cards, groups, searchPlaceholder, sort, countTex
         <div className="listing-results">
           {visible.length > 0 ? (
             <div className="card-grid">
-              {visible.map((card, i) => (
-                <Card key={card.id} card={card} priority={i < 3} />
+              {visible.map((card) => (
+                <Card key={card.id} card={card} />
               ))}
             </div>
           ) : (

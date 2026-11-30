@@ -423,7 +423,7 @@ const block = z.discriminatedUnion("type", [
   z.object({ type: z.literal("p"), text }),
   z.object({ type: z.literal("note"), text }),
   z.object({ type: z.literal("kicker"), text }),
-  z.object({ type: z.literal("callout"), title: text, text }),
+  z.object({ type: z.literal("callout"), title: text, text, href: text.optional() }),
   z.object({ type: z.literal("list"), items: z.array(text) }),
   z.object({ type: z.literal("link"), label: text, href: text }),
   z.object({ type: z.literal("image"), photo: text, alt: text }),

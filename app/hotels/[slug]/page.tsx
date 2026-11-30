@@ -2,6 +2,7 @@ import { FaqSection } from "@/components/FaqSection";
 import { hotelFaq } from "@/lib/faq";
 import Image from "next/image";
 import Link from "next/link";
+import { attractionsInArea } from "@/lib/related";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Icon } from "@/components/Icon";
@@ -74,6 +75,7 @@ export default async function HotelPage({ params }: Props) {
   const nearbyHotels = hotels.items
     .filter((h) => h.slug !== item.slug && h.url && h.areaSlug && h.areaSlug === item.areaSlug)
     .slice(0, 3);
+  const nearbyAttractions = attractionsInArea(item.areaSlug).slice(0, 3);
   const nearbyRestaurants = item.areaSlug
     ? getCollection("restaurants").items.filter((r) => r.areaSlug === item.areaSlug).slice(0, 3)
     : [];
@@ -108,7 +110,7 @@ export default async function HotelPage({ params }: Props) {
           <div className="detail-title">
             {photo?.credit && (
               <figure className="detail-thumb">
-                <Image src={photo.src} alt={photo.alt} width={120} height={120} priority />
+                <Image src={photo.src} alt={photo.alt} width={120} height={120} />
                 <figcaption>צילום: {photo.credit}</figcaption>
               </figure>
             )}
@@ -318,6 +320,23 @@ export default async function HotelPage({ params }: Props) {
                   </Link>
                 ))}
               </>
+            )}
+            {nearbyAttractions.length > 0 && (
+              <>
+                <div className="kicker">אטרקציות קרובות</div>
+                {nearbyAttractions.map((a) => (
+                  <Link key={a.id} href={a.href}>
+                    <Icon name="castle" />
+                    {a.name}
+                  </Link>
+                ))}
+              </>
+            )}
+            {area && (
+              <Link href={area.url}>
+                <Icon name="location_city" />
+                המדריך לאזור {area.name}
+              </Link>
             )}
             <div className="kicker">לתכנן את הטיול</div>
             <Link href="/itineraries/">

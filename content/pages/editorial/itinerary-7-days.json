@@ -57,7 +57,7 @@
           "name": "העיר העתיקה והטיילת",
           "meta": "הליכה כל היום",
           "text": "ארמון השירוואנשאהים, מגדל הבתולה והסמטאות בבוקר, הטיילת עד השקיעה.",
-          "photo": "assets/photos/maiden-tower.png",
+          "photo": "assets/photos/maiden-tower.webp",
           "alt": "מגדל הבתולה"
         },
         {
@@ -65,7 +65,7 @@
           "name": "באקו המודרנית",
           "meta": "הליכה ונסיעות קצרות",
           "text": "נזאמי וכיכר המזרקות, מרכז היידר אלייב, ותצפית על מגדלי הלהבה בערב.",
-          "photo": "assets/photos/heydar-center.png",
+          "photo": "assets/photos/heydar-center.webp",
           "alt": "מרכז היידר אלייב"
         },
         {

@@ -13,7 +13,7 @@ import { breadcrumbJsonLd, orgRef } from "@/lib/seo";
 // Guides get Article markup (author, publisher, dates); legal and system pages don't.
 const NOT_ARTICLE = ["/about/", "/contact/", "/privacy/", "/terms/", "/accessibility/", "/affiliate-disclosure/", "/authors/", "/sitemap/", "/credits/"];
 
-export function EditorialView({ page }: { page: EditorialPage }) {
+export function EditorialView({ page, related }: { page: EditorialPage; related?: React.ReactNode }) {
   const crumbs = editorialCrumbs(page);
   const faq = page.blocks.flatMap((b) => (b.type === "faq" ? b.items : []));
   const headings = page.blocks.filter((b) => b.type === "h2").map((b) => ("text" in b ? b.text : ""));
@@ -125,6 +125,7 @@ export function EditorialView({ page }: { page: EditorialPage }) {
             </p>
           )}
           <Blocks blocks={page.blocks} />
+          {related}
         </article>
         {page.sideNav ? (
           <nav className="ed-toc" aria-label={page.sideNav.title}>

@@ -17,7 +17,7 @@
   "blocks": [
     {
       "type": "image",
-      "photo": "assets/photos/boulevard-wheel.png",
+      "photo": "assets/photos/boulevard-wheel.webp",
       "alt": "הגלגל והטיילת בבאקו"
     },
     {
@@ -84,8 +84,8 @@
     },
     {
       "type": "image",
-      "photo": "assets/photos/boulevard-wheel.png",
-      "alt": ""
+      "photo": "assets/photos/boulevard-wheel.webp",
+      "alt": "גלגל הענק בטיילת של באקו"
     },
     {
       "type": "note",
@@ -94,7 +94,8 @@
     {
       "type": "callout",
       "title": "טיילת הים",
-      "text": "גנים, מתקנים ומקום לרוץ. הכי נוח אחרי הצהריים."
+      "text": "גנים, מתקנים ומקום לרוץ. הכי נוח אחרי הצהריים.",
+      "href": "/attractions/baku-boulevard/"
     },
     {
       "type": "note",
@@ -103,12 +104,13 @@
     {
       "type": "callout",
       "title": "מוזיאון השטיחים",
-      "text": "מקורה, קצר ומתאים ליום עם רוח."
+      "text": "מקורה, קצר ומתאים ליום עם רוח.",
+      "href": "/attractions/carpet-museum/"
     },
     {
       "type": "image",
-      "photo": "assets/photos/nizami-street.png",
-      "alt": ""
+      "photo": "assets/photos/nizami-street.webp",
+      "alt": "רחוב ניזאמי במרכז באקו"
     },
     {
       "type": "note",
@@ -117,12 +119,13 @@
     {
       "type": "callout",
       "title": "כיכר המזרקות",
-      "text": "אוכל, גלידה וחיי רחוב בשעות הערב."
+      "text": "אוכל, גלידה וחיי רחוב בשעות הערב.",
+      "href": "/attractions/fountains-square/"
     },
     {
       "type": "image",
-      "photo": "assets/photos/heydar-center.png",
-      "alt": ""
+      "photo": "assets/photos/heydar-center.webp",
+      "alt": "מרכז היידר אלייב בבאקו"
     },
     {
       "type": "note",
@@ -131,7 +134,8 @@
     {
       "type": "callout",
       "title": "מרכז היידר אלייב",
-      "text": "הדשא סביב הבניין נוח לעצירה, אך אין הרבה צל."
+      "text": "הדשא סביב הבניין נוח לעצירה, אך אין הרבה צל.",
+      "href": "/attractions/heydar-aliyev-center/"
     },
     {
       "type": "h2",
@@ -164,7 +168,8 @@
     {
       "type": "callout",
       "title": "פירוט לפי חודש",
-      "text": "ממוצעי טמפרטורה, ימי גשם ומה ללבוש. בעמודי מזג האוויר לפי חודש."
+      "text": "ממוצעי טמפרטורה, ימי גשם ומה ללבוש. בעמודי מזג האוויר לפי חודש.",
+      "href": "/weather/"
     },
     {
       "type": "h2",
@@ -265,22 +270,25 @@
       "type": "photoCards",
       "items": [
         {
-          "photo": "assets/photos/central-park.png",
+          "photo": "assets/photos/central-park.webp",
           "alt": "",
           "title": "מסלול משפחתי לשלושה ימים",
-          "badge": "מסלולים"
+          "badge": "מסלולים",
+          "href": "/itineraries/family/"
         },
         {
-          "photo": "assets/photos/port-baku-mall.png",
+          "photo": "assets/photos/port-baku-mall.webp",
           "alt": "",
           "title": "מלונות מתאימים למשפחות",
-          "badge": "מלונות"
+          "badge": "מלונות",
+          "href": "/hotels/"
         },
         {
-          "photo": "assets/photos/skyline-cloudy.png",
+          "photo": "assets/photos/skyline-cloudy.webp",
           "alt": "",
           "title": "תחבורה בבאקו: מטרו, Bolt והליכה",
-          "badge": "מידע למטייל"
+          "badge": "מידע למטייל",
+          "href": "/travel-info/transportation/"
         }
       ]
     }

@@ -65,7 +65,7 @@
           "meta": "העיר העתיקה · 40 דקות",
           "text": "העלייה לגג פתוחה לרוח. ביום סוער, אפשר להסתפק בקומות שבפנים.",
           "move": "הליכה",
-          "photo": "assets/photos/maiden-tower.png",
+          "photo": "assets/photos/maiden-tower.webp",
           "alt": "מגדל הבתולה"
         },
         {
@@ -107,7 +107,7 @@
           "meta": "נרימנוב · שעתיים וחצי",
           "text": "מוזיאונים ותערוכות מתחלפות בתוך הבניין של זהא חדיד. מקום שאפשר להעביר בו בוקר שלם בחום.",
           "move": "מונית 15 דק׳",
-          "photo": "assets/photos/heydar-center.png",
+          "photo": "assets/photos/heydar-center.webp",
           "alt": "מרכז היידר אלייב"
         },
         {
@@ -143,7 +143,7 @@
           "meta": "מרכז · שעה וחצי",
           "text": "בדצמבר העיר מתמלאת תאורת חג לקראת סוף החודש. ביום שקט, הליכה ברחוב המרכזי.",
           "move": "מונית",
-          "photo": "assets/photos/nizami-street.png",
+          "photo": "assets/photos/nizami-street.webp",
           "alt": "רחוב נזאמי"
         },
         {

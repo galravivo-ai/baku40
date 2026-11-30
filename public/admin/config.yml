@@ -3229,6 +3229,10 @@ collections:
         label: טקסט
         widget: text
         required: false
+      - name: href
+        label: קישור (לא חובה)
+        widget: string
+        required: false
     - name: list
       label: רשימה
       widget: object
@@ -3514,6 +3518,17 @@ collections:
         label: note
         widget: hidden
         required: false
+    - name: contactForm
+      label: טופס פנייה (נשלח למייל)
+      widget: object
+      fields:
+      - {name: title, label: כותרת, widget: string, required: false}
+      - {name: intro, label: פתיח, widget: text, required: false}
+      - {name: topics, label: נושאים לבחירה, widget: list, required: false}
+      - {name: subject, label: נושא המייל, widget: string, required: false}
+      - {name: context, label: הקשר (מצורף לפנייה), widget: string, required: false}
+      - {name: submitLabel, label: טקסט הכפתור, widget: string, required: false}
+      - {name: askPhone, label: לשאול טלפון, widget: boolean, required: false, default: true}
 
 - name: travel_info
   label: מידע למטייל (ויזה, כסף, SIM…)

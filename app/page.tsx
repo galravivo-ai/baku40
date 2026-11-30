@@ -12,10 +12,10 @@ import { getBakuTemperature } from "@/lib/weather";
 import "./home-fixes.css";
 
 const ITIN_ILLUS = [
-  "assets/photos/itin-classic.png",
-  "assets/photos/itin-family.png",
-  "assets/photos/itin-summer.png",
-  "assets/photos/itin-winter.png",
+  "assets/photos/itin-classic.webp",
+  "assets/photos/itin-family.webp",
+  "assets/photos/itin-summer.webp",
+  "assets/photos/itin-winter.webp",
 ];
 
 // Home page — design/Baku40 Home.dc.html (1a). All texts: content/pages/home.json.

@@ -2,7 +2,7 @@
   "url": "/attractions/",
   "crumbs": "דף הבית ← אטרקציות",
   "h1": "אטרקציות בבאקו",
-  "intro": "כל האטרקציות במאגר, עם אזור, משך ביקור ומה שחשוב לדעת לפני. לכל מקום מסומן גם למי הוא מתאים ומתי אפשר לוותר עליו. כדי שתוכלו לבחור, לא רק לסמן.",
+  "intro": "כאן כל האטרקציות בבאקו שבמאגר, עם אזור, משך ביקור ומה שחשוב לדעת לפני. לכל מקום מסומן גם למי הוא מתאים ומתי אפשר לוותר עליו. כדי שתוכלו לבחור, לא רק לסמן.",
   "featured": {
     "kicker": "מדריך מומלץ",
     "title": "מה שווה לראות ביום אחד",
@@ -54,7 +54,7 @@
   "items": [
     {
       "id": "old-city",
-      "photo": "assets/photos/maiden-tower.png",
+      "photo": "assets/photos/maiden-tower.webp",
       "photoAlt": "מגדל הבתולה בעיר העתיקה",
       "name": "העיר העתיקה",
       "area": "העיר העתיקה",
@@ -89,7 +89,7 @@
     },
     {
       "id": "maiden",
-      "photo": "assets/photos/maiden-tower.png",
+      "photo": "assets/photos/maiden-tower.webp",
       "photoAlt": "מגדל הבתולה",
       "name": "מגדל הבתולה",
       "area": "העיר העתיקה",
@@ -106,7 +106,7 @@
     },
     {
       "id": "heydar",
-      "photo": "assets/photos/heydar-center.png",
+      "photo": "assets/photos/heydar-center.webp",
       "photoAlt": "מרכז היידר אלייב",
       "name": "מרכז היידר אלייב",
       "area": "נרימנוב",
@@ -123,7 +123,7 @@
     },
     {
       "id": "boulevard",
-      "photo": "assets/photos/boulevard-wheel.png",
+      "photo": "assets/photos/boulevard-wheel.webp",
       "photoAlt": "הגלגל הענק בטיילת באקו",
       "name": "טיילת הים",
       "area": "הטיילת",
@@ -159,7 +159,7 @@
     },
     {
       "id": "fountain",
-      "photo": "assets/photos/nizami-street.png",
+      "photo": "assets/photos/nizami-street.webp",
       "photoAlt": "רחוב נזאמי וכיכר המזרקות",
       "name": "כיכר המזרקות",
       "area": "נזאמי",
@@ -176,7 +176,7 @@
     },
     {
       "id": "flame",
-      "photo": "assets/photos/flame-towers-red.png",
+      "photo": "assets/photos/flame-towers-red.webp",
       "photoAlt": "מגדלי הלהבה מוארים",
       "name": "מגדלי הלהבה",
       "area": "סבאיל",

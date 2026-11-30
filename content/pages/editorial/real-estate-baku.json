@@ -6,8 +6,8 @@
     "metaDescription": "נדל״ן בבאקו לרוכשים מחו״ל: איך עובד תהליך הרכישה לזרים, מיסוי ורישום, אילו אזורים מתפתחים ומה ההבדל בין דירה על הנייר לנכס מוכן.",
     "robots": "index,follow"
   },
-  "h1": "השקעות נדל\"ן בבאקו",
-  "intro": "מה באמת צריך לדעת לפני שקונים נכס בבאקו: איך עובד התהליך לזרים, מה נדרש מבחינת מיסוי ורישום, אילו אזורים מתפתחים ומה ההבדל בין רכישה על הנייר לנכס מוכן. בלי הבטחות תשואה ובלי מספרים בלי מקור.",
+  "h1": "נדל״ן בבאקו: מה לדעת לפני שקונים",
+  "intro": "נדל״ן בבאקו: מה באמת צריך לדעת לפני שקונים נכס בעיר, איך עובד התהליך לזרים, מה נדרש מבחינת מיסוי ורישום, אילו אזורים מתפתחים ומה ההבדל בין רכישה על הנייר לנכס מוכן. בלי הבטחות תשואה ובלי מספרים בלי מקור.",
   "meta": [
     "כל הנתונים הכספיים באתר נושאים מקור ותאריך בדיקה"
   ],
@@ -16,7 +16,7 @@
     {
       "type": "image",
       "photo": "assets/photos/seabreeze-masterplan.jpg",
-      "alt": ""
+      "alt": "תוכנית האב של מכלול Sea Breeze (הדמיה)"
     },
     {
       "type": "kicker",
@@ -85,7 +85,7 @@
           ]
         },
         {
-          "photo": "assets/photos/skyline-cloudy.png",
+          "photo": "assets/photos/skyline-cloudy.webp",
           "alt": "White City",
           "title": "White City",
           "tag": "התחדשות",
@@ -106,7 +106,7 @@
           ]
         },
         {
-          "photo": "assets/photos/nizami-street.png",
+          "photo": "assets/photos/nizami-street.webp",
           "alt": "מרכז העיר",
           "title": "מרכז העיר",
           "tag": "בנוי",
@@ -289,7 +289,7 @@
           "note": "הדמיות יזם · נבדק יולי 2026"
         },
         {
-          "photo": "assets/photos/skyline-cloudy.png",
+          "photo": "assets/photos/skyline-cloudy.webp",
           "alt": "",
           "title": "פרויקט White City",
           "badge": "בבנייה · White City",
@@ -297,7 +297,7 @@
           "note": "ממתין לאימות מסמכים"
         },
         {
-          "photo": "assets/photos/nizami-street.png",
+          "photo": "assets/photos/nizami-street.webp",
           "alt": "",
           "title": "פרויקט מרכז העיר",
           "badge": "מוכן · נזאמי",

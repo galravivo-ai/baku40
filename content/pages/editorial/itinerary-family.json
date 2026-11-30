@@ -83,7 +83,7 @@
           "meta": "הטיילת · שעתיים וחצי",
           "text": "שטוחה לגמרי ונגישה לעגלה, עם גנים, מתקנים ואופניים משפחתיים להשכרה. המקום שהכי קשה להיכשל בו עם ילדים.",
           "move": "הליכה",
-          "photo": "assets/photos/boulevard-wheel.png",
+          "photo": "assets/photos/boulevard-wheel.webp",
           "alt": "הטיילת"
         },
         {
@@ -106,7 +106,7 @@
           "meta": "מרכז · שעה וחצי",
           "text": "גלידה, אוכל וחיי רחוב בערב.",
           "move": "סיום יום",
-          "photo": "assets/photos/nizami-street.png",
+          "photo": "assets/photos/nizami-street.webp",
           "alt": "כיכר המזרקות"
         }
       ]
@@ -129,7 +129,7 @@
           "text": "מגדל הבתולה, הסמטאות והחומות. עם ילדים, זה הזמן הסביר לפני שהעניין נגמר.",
           "tip": "מכוניות נכנסות לסמטאות. ילד שרץ קדימה צריך להיות ביד.",
           "move": "הליכה",
-          "photo": "assets/photos/maiden-tower.png",
+          "photo": "assets/photos/maiden-tower.webp",
           "alt": "מגדל הבתולה"
         },
         {
@@ -146,7 +146,7 @@
           "text": "מדשאות רחבות בחוץ ומוזיאון בובות בפנים, שילוב שעובד גם עם ילדים קטנים.",
           "tip": "אין הרבה צל על המדשאות. בקיץ, קודם בפנים ואחר כך בחוץ.",
           "move": "סיום יום",
-          "photo": "assets/photos/heydar-center.png",
+          "photo": "assets/photos/heydar-center.webp",
           "alt": "מרכז היידר אלייב"
         }
       ]
@@ -168,7 +168,7 @@
           "meta": "מרכז · שעה וחצי",
           "text": "צל, ספסלים ומקום לרוץ, במרחק הליכה מהעיר העתיקה.",
           "move": "הליכה",
-          "photo": "assets/photos/central-park.png",
+          "photo": "assets/photos/central-park.webp",
           "alt": "הפארק המרכזי"
         },
         {
@@ -184,7 +184,7 @@
           "meta": "Dağüstü · שעה",
           "text": "תצפית על המפרץ ועל מגדלי הלהבה כשהם נדלקים. מגיעים במונית עד למעלה.",
           "move": "סיום יום",
-          "photo": "assets/photos/flame-towers-red.png",
+          "photo": "assets/photos/flame-towers-red.webp",
           "alt": "מגדלי הלהבה"
         }
       ]

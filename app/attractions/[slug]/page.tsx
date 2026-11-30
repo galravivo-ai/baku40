@@ -5,6 +5,8 @@ import { Icon } from "@/components/Icon";
 import { JsonLd } from "@/components/JsonLd";
 import { Photo } from "@/components/Photo";
 import { SaveButton } from "@/components/SaveButton";
+import { RelatedLinks } from "@/components/RelatedLinks";
+import { attractionsInArea, hotelsInArea, itinerariesWith } from "@/lib/related";
 import { EditorialView } from "@/components/editorial/EditorialView";
 import { absoluteUrl, getAreas, getAttractionsPage, getEditorialPage } from "@/lib/content";
 import { editorialMetadata } from "@/lib/editorial";
@@ -40,10 +42,38 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function AttractionPage({ params }: Props) {
   const { item, full } = await load(params);
-  if (full) return <EditorialView page={full} />;
+  const area = getAreas().find((a) => a.slug === item.areaSlug);
+  const related = (
+    <RelatedLinks
+      groups={[
+        { title: "האזור", icon: "location_city", links: area ? [{ href: area.url, label: area.name, meta: area.subtitle }] : [] },
+        {
+          title: "מלונות קרובים",
+          icon: "hotel",
+          links: hotelsInArea(item.areaSlug)
+            .slice(0, 2)
+            .map((h) => ({ href: h.url!, label: h.nameHe ?? h.name, meta: h.meta })),
+        },
+        {
+          title: "מסלול שעובר כאן",
+          icon: "route",
+          links: itinerariesWith(item.name)
+            .slice(0, 1)
+            .map((p) => ({ href: p.url, label: p.h1 })),
+        },
+        {
+          title: "עוד אטרקציות באזור",
+          icon: "castle",
+          links: attractionsInArea(item.areaSlug, item.href)
+            .slice(0, 3)
+            .map((a) => ({ href: a.href, label: a.name })),
+        },
+      ]}
+    />
+  );
+  if (full) return <EditorialView page={full} related={related} />;
 
   const page = getAttractionsPage();
-  const area = getAreas().find((a) => a.slug === item.areaSlug);
   const crumbs = [
     { label: "דף הבית", href: "/" },
     { label: page.h1, href: page.url },
@@ -94,6 +124,7 @@ export default async function AttractionPage({ params }: Props) {
             <h2 className="info-box__title">{page.box.title}</h2>
             <p className="info-box__text">{page.box.text}</p>
           </aside>
+          {related}
         </div>
         <aside className="detail-side">
           <div className="side-card">

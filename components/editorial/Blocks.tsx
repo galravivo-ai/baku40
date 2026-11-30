@@ -4,6 +4,7 @@ import { getAttractionsPage, getCollection } from "@/lib/content";
 import type { Block } from "@/lib/schema";
 import { Photo } from "../Photo";
 import { ContactForm } from "../ContactForm";
+import { attractionForStop } from "@/lib/related";
 
 
 function A({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) {
@@ -58,7 +59,7 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
           case "callout":
             return (
               <aside key={i} className="info-box ed-block">
-                <h3 className="info-box__title">{b.title}</h3>
+                <h3 className="info-box__title">{b.href ? <A href={b.href}>{b.title}</A> : b.title}</h3>
                 <p className="info-box__text">{b.text}</p>
               </aside>
             );
@@ -209,7 +210,10 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
                       )}
                       <div className="ed-stop__body">
                         <strong>
-                          {s.name}
+                          {(() => {
+                            const at = attractionForStop(s.name);
+                            return at ? <Link href={at.href}>{s.name}</Link> : s.name;
+                          })()}
                           {s.optional && <span className="ed-pcard__tag">אופציונלי</span>}
                         </strong>
                         <span className="ed-stop__meta">{s.meta}</span>

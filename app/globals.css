@@ -2012,7 +2012,7 @@ html.a11y-contrast .a11y__tile[aria-checked="true"] { outline: 3px solid #ffe600
 }
 
 /* Lead / contact forms (components/ContactForm.tsx) */
-.lead-form { display: grid; gap: 16px; background: var(--bg-blue, #eef6fc); border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
+.lead-form { position: relative; display: grid; gap: 16px; background: var(--bg-blue, #eef6fc); border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
 .lead-form__title { font: 800 24px/1.3 var(--font-head); color: var(--navy); margin: 0; }
 .lead-form__intro { margin: 0; color: var(--navy); opacity: .85; }
 .lead-form__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
@@ -2020,10 +2020,22 @@ html.a11y-contrast .a11y__tile[aria-checked="true"] { outline: 3px solid #ffe600
 .lead-form input, .lead-form select, .lead-form textarea { font: 400 16px var(--font-body); padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); color: var(--navy); min-height: 48px; }
 .lead-form textarea { resize: vertical; }
 .lead-form input:focus, .lead-form select:focus, .lead-form textarea:focus { outline: 2px solid var(--active); outline-offset: 1px; }
-.lead-form__hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+/* Honeypot: clipped in place (an offset like left:-9999px overflows sideways in RTL). */
+.lead-form__hp { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); opacity: 0; pointer-events: none; }
 .lead-form__legal { margin: 0; font-size: 13px; color: var(--navy); opacity: .75; }
 .lead-form .btn { justify-self: start; }
 .lead-form__error { margin: 0; color: #b42318; font-weight: 600; }
 .lead-form--done strong { font: 800 22px var(--font-head); color: var(--navy); }
 .lead-form--done p { margin: 0; }
 @media (max-width: 700px) { .lead-form { padding: 20px; } .lead-form .btn { justify-self: stretch; } }
+
+/* Related links under attraction pages (components/RelatedLinks.tsx) */
+.related { border-top: 1px solid var(--line); padding-top: 24px; }
+.related__title { font: 800 22px/1.3 var(--font-head); color: var(--navy); margin: 0 0 16px; }
+.related__groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.related__group ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; }
+.related__group li { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.related__group li .icon { color: var(--active); font-size: 18px; align-self: center; }
+.related__group a { font-weight: 700; color: var(--navy); }
+.related__meta { width: 100%; font-size: 13px; color: var(--text-muted); padding-inline-start: 26px; }
+.area-items[hidden] { display: none; }

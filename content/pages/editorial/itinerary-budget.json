@@ -58,7 +58,7 @@
           "meta": "העיר העתיקה · שעתיים",
           "text": "ההליכה בתוך החומות חופשית. מגדל הבתולה וארמון השירוואנשאהים בתשלום, ואם בוחרים אחד, הארמון נותן יותר.",
           "move": "הליכה",
-          "photo": "assets/photos/maiden-tower.png",
+          "photo": "assets/photos/maiden-tower.webp",
           "alt": "העיר העתיקה"
         },
         {
@@ -74,7 +74,7 @@
           "meta": "הטיילת · שלוש שעות",
           "text": "כמה קילומטרים של פארק לאורך המפרץ, בחינם. המקום שבו העיר מבלה בערב.",
           "move": "הליכה",
-          "photo": "assets/photos/boulevard-wheel.png",
+          "photo": "assets/photos/boulevard-wheel.webp",
           "alt": "הטיילת"
         },
         {
@@ -83,7 +83,7 @@
           "meta": "מרכז · שעה",
           "text": "חיי הרחוב של באקו בשיא, בלי להוציא כסף.",
           "move": "סיום יום",
-          "photo": "assets/photos/nizami-street.png",
+          "photo": "assets/photos/nizami-street.webp",
           "alt": "רחוב נזאמי"
         }
       ]
@@ -109,7 +109,7 @@
           "meta": "נרימנוב · שעה",
           "text": "הבניין של זהא חדיד מרשים לא פחות מבחוץ, והמדשאות סביבו פתוחות. הכניסה לתערוכות בתשלום, וזה האתר ששווה את הכרטיס היום.",
           "move": "מטרו",
-          "photo": "assets/photos/heydar-center.png",
+          "photo": "assets/photos/heydar-center.webp",
           "alt": "מרכז היידר אלייב"
         },
         {
@@ -125,7 +125,7 @@
           "meta": "Dağüstü · שעה וחצי",
           "text": "עולים במדרגות מהטיילת, או בפוניקולר הזול כשהוא פועל. התצפית על המפרץ ועל מגדלי הלהבה בחינם, והכי יפה אחרי החשכה.",
           "move": "סיום יום",
-          "photo": "assets/photos/flame-towers-red.png",
+          "photo": "assets/photos/flame-towers-red.webp",
           "alt": "מגדלי הלהבה"
         }
       ]

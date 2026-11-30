@@ -54,7 +54,7 @@ export default function MagazinePage() {
           return (
             <Link key={a.url} href={a.url} className="mag-card">
               <div className="mag-card__media">
-                {img && "photo" in img ? <Photo photo={img.photo} alt="" sizes="400px" /> : null}
+                {img && "photo" in img ? <Photo photo={img.photo} alt="" sizes="(max-width: 700px) 100vw, 400px" /> : null}
               </div>
               <span className="mag-card__title">{a.h1}</span>
               <span className="mag-card__text">{a.intro}</span>
@@ -64,7 +64,7 @@ export default function MagazinePage() {
         {teasers.map((m) => (
           <div key={m.title} className="mag-card mag-card--soon">
             <div className="mag-card__media">
-              <Photo photo={m.photo} alt="" sizes="400px" />
+              <Photo photo={m.photo} alt="" sizes="(max-width: 700px) 100vw, 400px" />
             </div>
             <span className="mag-card__cat">{m.cat} · בקרוב</span>
             <span className="mag-card__title">{m.title}</span>

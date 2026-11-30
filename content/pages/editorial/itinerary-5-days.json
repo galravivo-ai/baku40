@@ -62,7 +62,7 @@
           "meta": "העיר העתיקה · 3 שעות",
           "text": "הליבה ההיסטורית של העיר, והסמטאות שבתוך החומות.",
           "move": "הליכה",
-          "photo": "assets/photos/maiden-tower.png",
+          "photo": "assets/photos/maiden-tower.webp",
           "alt": "מגדל הבתולה"
         },
         {
@@ -71,7 +71,7 @@
           "meta": "הטיילת · 2–3 שעות",
           "text": "הליכה לאורך המפרץ, עם עצירה במוזיאון השטיחים אם יש רוח.",
           "move": "סיום יום",
-          "photo": "assets/photos/boulevard-wheel.png",
+          "photo": "assets/photos/boulevard-wheel.webp",
           "alt": "הטיילת"
         }
       ]
@@ -93,7 +93,7 @@
           "meta": "מרכז · שעה וחצי",
           "text": "הרחוב המרכזי של העיר.",
           "move": "נסיעה 15 דק׳",
-          "photo": "assets/photos/nizami-street.png",
+          "photo": "assets/photos/nizami-street.webp",
           "alt": "רחוב נזאמי"
         },
         {
@@ -109,7 +109,7 @@
           "meta": "Dağüstü · שעה",
           "text": "התצפית על המפרץ המואר.",
           "move": "סיום יום",
-          "photo": "assets/photos/flame-towers-red.png",
+          "photo": "assets/photos/flame-towers-red.webp",
           "alt": "מגדלי הלהבה"
         }
       ]

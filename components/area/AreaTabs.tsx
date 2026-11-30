@@ -28,17 +28,20 @@ export function AreaTabs({ tabs }: { tabs: AreaTab[] }) {
           </button>
         ))}
       </div>
-      <ul className="area-items" role="tabpanel">
-        {tab.items.map((i) => (
-          <li key={i.name} className="area-item">
-            <div className="area-item__media">{i.photo}</div>
-            <div className="area-item__body">
-              <strong>{i.href ? <Link href={i.href}>{i.name}</Link> : i.name}</strong>
-              <span>{i.meta}</span>
-            </div>
-          </li>
-        ))}
-      </ul>
+      {/* Every panel is in the HTML (inactive ones hidden) so crawlers see all the links. */}
+      {tabs.map((t) => (
+        <ul key={t.label} className="area-items" role="tabpanel" hidden={t !== tab}>
+          {t.items.map((i) => (
+            <li key={i.name} className="area-item">
+              <div className="area-item__media">{i.photo}</div>
+              <div className="area-item__body">
+                <strong>{i.href ? <Link href={i.href}>{i.name}</Link> : i.name}</strong>
+                <span>{i.meta}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
+      ))}
     </div>
   );
 }

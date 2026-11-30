@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { Photo } from "@/components/Photo";
 import { AreaTabs, type AreaTab } from "@/components/area/AreaTabs";
 import { absoluteUrl, getAreas, getCollection } from "@/lib/content";
+import { attractionForStop, attractionsInArea } from "@/lib/related";
 import { areaWordCount, breadcrumbJsonLd, MIN_INDEXABLE_WORDS, pageMetadata, type Crumb } from "@/lib/seo";
 
 // Area page — design/Baku40 Editorial Templates.dc.html (3b). Long-form text
@@ -64,7 +65,23 @@ export default async function AreaPage({ params }: Props) {
       })),
     });
   };
-  fromEditorial("אטרקציות");
+  const areaAttractions = attractionsInArea(area.slug);
+  if (editorial("אטרקציות")) {
+    fromEditorial("אטרקציות");
+    // Editorial items get the attraction's page when its name matches one.
+    const tab = tabs[tabs.length - 1];
+    tab.items = tab.items.map((i) => ({ ...i, href: attractionForStop(i.name)?.href }));
+  } else if (areaAttractions.length) {
+    tabs.push({
+      label: "אטרקציות",
+      items: areaAttractions.map((a) => ({
+        name: a.name,
+        meta: a.dur,
+        href: a.href,
+        photo: <Photo photo={a.photo} alt={a.photoAlt} sizes="96px" showTags={false} />,
+      })),
+    });
+  }
   if (hotels.length) {
     tabs.push({
       label: "מלונות",

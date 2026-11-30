@@ -13,7 +13,7 @@
   ],
   "images": [
     {
-      "photo": "assets/photos/boulevard-wheel.png",
+      "photo": "assets/photos/boulevard-wheel.webp",
       "alt": "טיילת באקו"
     }
   ],
@@ -38,7 +38,7 @@
       "type": "photoCards",
       "items": [
         {
-          "photo": "assets/photos/boulevard-wheel.png",
+          "photo": "assets/photos/boulevard-wheel.webp",
           "alt": "הטיילת ולונה פארק",
           "title": "הטיילת ולונה פארק",
           "text": "שטוח לגמרי, אופניים משפחתיים להשכרה, ושירותים לאורך הדרך.",
@@ -46,7 +46,7 @@
           "href": "/attractions/baku-boulevard/"
         },
         {
-          "photo": "assets/photos/heydar-center.png",
+          "photo": "assets/photos/heydar-center.webp",
           "alt": "מרכז היידר אלייב",
           "title": "מרכז היידר אלייב",
           "text": "מדשאות רחבות בחוץ ומוזיאון בובות בפנים, שילוב שעובד גם על ילדים קטנים.",
@@ -54,7 +54,7 @@
           "href": "/attractions/heydar-aliyev-center/"
         },
         {
-          "photo": "assets/photos/central-park.png",
+          "photo": "assets/photos/central-park.webp",
           "alt": "הפארק המרכזי",
           "title": "הפארק המרכזי",
           "text": "צל, ספסלים ומרחק הליכה מהעיר העתיקה. נקודת הפוגה בין אטרקציות.",

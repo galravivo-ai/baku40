@@ -3,7 +3,7 @@
     "note": "metaTitle/metaDescription של דף הבית נמצאים ב-site.json (staticPages '/')."
   },
   "hero": {
-    "photo": "assets/photos/hero-sunset-desktop.png",
+    "photo": "assets/photos/hero-sunset-desktop.webp",
     "photoAlt": "מגדלי הלהבה וטיילת באקו בשקיעה",
     "kicker": "מדריך באקו בעברית",
     "h1": "באקו,\nבלי ניחושים.",
@@ -81,46 +81,46 @@
       "icon": "castle",
       "href": "/attractions/",
       "sub": "68 מקומות עם שעות ומחירים",
-      "photo": "assets/photos/quick-attractions.png"
+      "photo": "assets/photos/quick-attractions.webp"
     },
     {
       "title": "מסלולים",
       "icon": "route",
       "href": "/itineraries/",
       "sub": "מיום אחד ועד שבוע",
-      "photo": "assets/photos/quick-routes.png"
+      "photo": "assets/photos/quick-routes.webp"
     },
     {
       "title": "מלונות",
       "icon": "hotel",
       "href": "/hotels/",
       "sub": "לפי אזור ולפי קהל",
-      "photo": "assets/photos/quick-hotels.png"
+      "photo": "assets/photos/quick-hotels.webp"
     },
     {
       "title": "אוכל",
       "icon": "restaurant",
       "href": "/restaurants/",
       "sub": "מקומי, גגות, ארוחת בוקר",
-      "photo": "assets/photos/quick-food.png"
+      "photo": "assets/photos/quick-food.webp"
     },
     {
       "title": "טיולי יום",
       "icon": "landscape",
       "href": "/day-trips/",
       "sub": "גובוסטן, גבאלה, שאהדאג",
-      "photo": "assets/photos/quick-daytrips.png"
+      "photo": "assets/photos/quick-daytrips.webp"
     },
     {
       "title": "מידע למטייל",
       "icon": "luggage",
       "href": "/travel-info/",
       "sub": "ויזה, כסף, תחבורה",
-      "photo": "assets/photos/quick-info.png"
+      "photo": "assets/photos/quick-info.webp"
     }
   ],
   "firstTime": {
-    "photo": "assets/photos/nizami-street.png",
+    "photo": "assets/photos/nizami-street.webp",
     "photoAlt": "רחוב נזאמי במרכז באקו",
     "kicker": "להתחיל מכאן",
     "title": "פעם ראשונה בבאקו?",
@@ -198,7 +198,7 @@
     "items": [
       {
         "id": "flame",
-        "photo": "assets/photos/flame-towers-night.png",
+        "photo": "assets/photos/flame-towers-night.webp",
         "photoAlt": "מגדלי הלהבה מוארים בלילה",
         "name": "מגדלי הלהבה",
         "area": "סבאיל",
@@ -212,7 +212,7 @@
       },
       {
         "id": "maiden",
-        "photo": "assets/photos/maiden-tower.png",
+        "photo": "assets/photos/maiden-tower.webp",
         "photoAlt": "מגדל הבתולה בעיר העתיקה של באקו",
         "name": "מגדל הבתולה",
         "area": "העיר העתיקה",
@@ -226,7 +226,7 @@
       },
       {
         "id": "heydar",
-        "photo": "assets/photos/heydar-center.png",
+        "photo": "assets/photos/heydar-center.webp",
         "photoAlt": "מרכז היידר אלייב בבאקו",
         "name": "מרכז היידר אלייב",
         "area": "נרימנוב",
@@ -239,7 +239,7 @@
       },
       {
         "id": "boulevard",
-        "photo": "assets/photos/boulevard-wheel.png",
+        "photo": "assets/photos/boulevard-wheel.webp",
         "photoAlt": "הגלגל הענק בטיילת באקו",
         "name": "טיילת הים",
         "area": "הטיילת",
@@ -253,7 +253,7 @@
       },
       {
         "id": "fountain",
-        "photo": "assets/photos/nizami-street.png",
+        "photo": "assets/photos/nizami-street.webp",
         "photoAlt": "רחוב נזאמי וכיכר המזרקות",
         "name": "כיכר המזרקות",
         "area": "נזאמי",
@@ -266,7 +266,7 @@
       },
       {
         "id": "mosque",
-        "photo": "assets/photos/heydar-mosque.png",
+        "photo": "assets/photos/heydar-mosque.webp",
         "photoAlt": "מסגד היידר בבאקו",
         "name": "מסגד היידר",
         "area": "בינגאדי",
@@ -278,7 +278,7 @@
       },
       {
         "id": "crystal",
-        "photo": "assets/photos/crystal-hall.png",
+        "photo": "assets/photos/crystal-hall.webp",
         "photoAlt": "קריסטל הול מואר בלילה",
         "name": "קריסטל הול",
         "area": "הטיילת",
@@ -346,7 +346,7 @@
         "slug": "fairmont-baku-flame-towers",
         "stars": "★★★★★",
         "area": "מגדלי הלהבה · סבאיל",
-        "photo": "assets/photos/hotel-fairmont.png",
+        "photo": "assets/photos/hotel-fairmont.webp",
         "photoAlt": "פיירמונט באקו מגדלי הלהבה בערב",
         "text": "נוף פתוח על המפרץ וספא מקורה. מתאים לזוגות ולנוסעים עסקיים; פחות למי שרוצה לצאת ולהיכנס ברגל כל היום.",
         "tags": [
@@ -360,7 +360,7 @@
         "slug": "four-seasons-hotel-baku",
         "stars": "★★★★★",
         "area": "קצה העיר העתיקה",
-        "photo": "assets/photos/hotel-fourseasons.png",
+        "photo": "assets/photos/hotel-fourseasons.webp",
         "photoAlt": "פור סיזנס באקו בערב",
         "text": "המיקום הוא היתרון: העיר העתיקה, הטיילת וכיכר המזרקות במרחק הליכה. בחירה טובה לביקור ראשון קצר.",
         "tags": [
@@ -374,7 +374,7 @@
         "slug": "jw-marriott-absheron-baku",
         "stars": "★★★★★",
         "area": "מרכז · מול הטיילת",
-        "photo": "assets/photos/hotel-jw.png",
+        "photo": "assets/photos/hotel-jw.webp",
         "photoAlt": "ג׳יי. וו. מריוט אבשרון באקו",
         "text": "מרכזי מאוד, עם בריכה וחדרים משפחתיים. הכי נוח למשפחות שרוצות לחזור למלון באמצע היום.",
         "tags": [
@@ -406,7 +406,7 @@
     "items": [
       {
         "slug": "shirvanshah-museum-restaurant",
-        "photo": "assets/photos/food-shirvanshah.png",
+        "photo": "assets/photos/food-shirvanshah.webp",
         "photoAlt": "חדר האוכל המקומר במסעדת שירוואנשאה",
         "cuisine": "אזרבייג׳ני",
         "area": "העיר העתיקה",
@@ -416,7 +416,7 @@
       },
       {
         "slug": "dolma",
-        "photo": "assets/photos/food-dolma.png",
+        "photo": "assets/photos/food-dolma.webp",
         "photoAlt": "חלל המסעדה דולמה",
         "cuisine": "מטבח מקומי",
         "area": "מרכז",
@@ -425,7 +425,7 @@
       },
       {
         "slug": "nakhchivan",
-        "photo": "assets/photos/food-nakhchivan.png",
+        "photo": "assets/photos/food-nakhchivan.webp",
         "photoAlt": "חזית מסעדת נחצ׳יוון",
         "cuisine": "מנגל",
         "area": "מרכז",
@@ -516,19 +516,19 @@
     "items": [
       {
         "cat": "מסלולים",
-        "photo": "assets/photos/skyline-cloudy.png",
+        "photo": "assets/photos/skyline-cloudy.webp",
         "title": "שלושה ימים בבאקו בלי לרוץ",
         "text": "איך מחלקים את העיר לשלושה ימים לפי גיאוגרפיה, ולא לפי רשימת אטרקציות."
       },
       {
         "cat": "אוכל",
-        "photo": "assets/photos/central-park.png",
+        "photo": "assets/photos/central-park.webp",
         "title": "מה מזמינים במסעדה אזרבייג׳נית",
         "text": "מנגל, דולמה, מרקים ולחם, ומה כדאי לדעת על כשרות בבאקו."
       },
       {
         "cat": "טיפים",
-        "photo": "assets/photos/crystal-hall.png",
+        "photo": "assets/photos/crystal-hall.webp",
         "title": "טעויות של מטיילים בפעם הראשונה",
         "text": "בחירת אזור לינה לא נוחה, יותר מדי אטרקציות ביום, וזמני נסיעה שלא נלקחו בחשבון."
       }
