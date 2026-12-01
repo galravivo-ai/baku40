@@ -28,7 +28,11 @@ export function SiteHeaderClient({
   siteName: string;
   cta: { label: string; href: string };
 }) {
-  const pathname = usePathname() ?? "/";
+  // When Vercel regenerates the home page in the background (ISR), the server
+  // sees "/index" while the browser sees "/". Treat both as the home page so
+  // the header (overlay, logo) hydrates without a mismatch.
+  const rawPath = usePathname() ?? "/";
+  const pathname = rawPath === "/index" || rawPath === "/index/" || rawPath === "" ? "/" : rawPath;
   const [mega, setMega] = useState<string | null>(null);
   const [drawer, setDrawer] = useState(false);
   const [openItem, setOpenItem] = useState<string | null>(null);
