@@ -15,7 +15,11 @@
         { "id": "eggRescue", "name": "מצילים ביצים", "icon": "egg" },
         { "id": "feedDino", "name": "מאכילים דינוזאור", "icon": "fruit" }
       ] },
-    { "id": "basket", "name": "מגרש הכדורסל", "starsToUnlock": 9999, "ready": false, "games": [] },
+    { "id": "basket", "name": "מגרש הכדורסל", "starsToUnlock": 16, "ready": true,
+      "games": [
+        { "id": "hoopShot", "name": "קולעים לסל", "icon": "bball" },
+        { "id": "basketCount", "name": "סופרים סלים", "icon": "bball" }
+      ] },
     { "id": "forest", "name": "יער החיות", "starsToUnlock": 9999, "ready": false, "games": [] },
     { "id": "city", "name": "עיר גיבורי־העל", "starsToUnlock": 9999, "ready": false, "games": [] },
     { "id": "castle", "name": "טירת הכוכבים", "starsToUnlock": 9999, "ready": false, "games": [] }

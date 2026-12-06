@@ -556,6 +556,12 @@ export function icons(scene: Phaser.Scene) {
     ell(c, 72, 50, 6, 6); c.fillStyle = '#ff5a5f'; c.fill(); ell(c, 82, 62, 6, 6); c.fillStyle = '#3ec1ff'; c.fill();
   });
   ic('jump', (c) => { c.beginPath(); c.moveTo(55, 12); c.lineTo(92, 50); c.lineTo(70, 50); c.lineTo(70, 70); c.lineTo(40, 70); c.lineTo(40, 50); c.lineTo(18, 50); c.closePath(); white(c); rr(c, 30, 80, 50, 14, 6); white(c, 6); });
+  ic('throw', (c) => {
+    ell(c, 55, 55, 38, 38); white(c);
+    c.strokeStyle = INK; c.lineWidth = 5;
+    c.beginPath(); c.moveTo(17, 55); c.lineTo(93, 55); c.moveTo(55, 17); c.lineTo(55, 93); c.stroke();
+    c.beginPath(); c.arc(14, 55, 30, -1, 1); c.stroke(); c.beginPath(); c.arc(96, 55, 30, Math.PI - 1, Math.PI + 1); c.stroke();
+  });
   ic('kick', (c) => { ell(c, 55, 55, 38, 38); white(c); starPath(c, 55, 55, 14, 11, 5); c.fillStyle = INK; c.fill(); });
   ic('magic', (c) => { c.lineWidth = 14; c.strokeStyle = INK; c.beginPath(); c.moveTo(20, 92); c.lineTo(66, 46); c.stroke(); c.lineWidth = 7; c.strokeStyle = '#fff'; c.stroke(); starPath(c, 74, 36, 26, 11); fs(c, '#ffd23a', 6); });
   ic('star', (c) => starTex(c, 55, 58, 44, 6));

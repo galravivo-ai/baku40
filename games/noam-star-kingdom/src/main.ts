@@ -17,6 +17,8 @@ import { LaneDrive } from './scenes/games/LaneDrive';
 import { Parking } from './scenes/games/Parking';
 import { EggRescue } from './scenes/games/EggRescue';
 import { FeedDino } from './scenes/games/FeedDino';
+import { HoopShot } from './scenes/games/HoopShot';
+import { BasketCount } from './scenes/games/BasketCount';
 
 async function start() {
   Save.load();
@@ -34,7 +36,7 @@ async function start() {
     input: { activePointers: 3 },
     // Use real elapsed time (no smoothing), so timers keep pace on slow machines and unfocused windows.
     fps: { smoothStep: false },
-    scene: [BootScene, TitleScene, MapScene, WorldHubScene, RewardScene, CollectionScene, FreeGamesScene, KickGoal, BallCount, LaneDrive, Parking, EggRescue, FeedDino],
+    scene: [BootScene, TitleScene, MapScene, WorldHubScene, RewardScene, CollectionScene, FreeGamesScene, KickGoal, BallCount, LaneDrive, Parking, EggRescue, FeedDino, HoopShot, BasketCount],
   });
 
   // Any first tap/click/key unlocks audio (browser rule).

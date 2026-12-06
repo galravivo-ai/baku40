@@ -209,4 +209,5 @@ export const WORLD_THEME: Record<string, { sky: [string, string, string]; far: s
   stadium: { sky: ['#5fb4ff', '#a8dcff', '#e9f7ff'], far: '#7fb0e8', near: '#6fcf7a', ground: ['#5ccf5a', '#2f9e44'], deco: 'grass' },
   race: { sky: ['#ff9f6b', '#ffd08a', '#fff1c9'], far: '#c48ad8', near: '#8fd47a', ground: ['#6b6b84', '#4b4b63'], deco: 'asphalt' },
   dino: { sky: ['#7ad1c8', '#c9f0c9', '#fff6d6'], far: '#7d9c6a', near: '#5fae55', ground: ['#d9b77a', '#b08a52'], deco: 'sand' },
+  basket: { sky: ['#ff8fa3', '#ffc48a', '#fff0d0'], far: '#a58ad8', near: '#7fcf8a', ground: ['#f0a95a', '#c9772e'], deco: 'asphalt' },
 };

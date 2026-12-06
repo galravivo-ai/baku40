@@ -3,6 +3,8 @@ import Phaser from 'phaser';
 import { skyBackdrop } from './backdrop';
 import { Button, Fx, HUD, W, H, buttonTexture, go, txt } from '../ui/ui';
 import { Content } from '../core/content';
+import { GAME_SCENES } from '../core/adventure';
+import { Rewards } from '../core/rewards';
 import { Save } from '../core/save';
 import { Sound } from '../core/audio';
 import { Voice } from '../core/voice';
@@ -141,23 +143,23 @@ export class FreeGamesScene extends Phaser.Scene {
     txt(this, W / 2, 230, 'משחקים חופשיים', 80, '#ffe14d');
     Voice.say('בחר משחק!');
     const all = Content.worlds.flatMap((w) => w.games.map((g) => ({ w, g })));
-    const icon: Record<string, [string, number]> = { ballCount: ['ball', 1.2], kickGoal: ['goal', 0.55], laneDrive: ['car_rear_red', 0.75], parking: ['car_top_blue', 0.6], eggRescue: ['egg', 0.85], feedDino: ['fruit_apple', 1.5] };
-    const scenes: Record<string, string> = { ballCount: 'BallCount', kickGoal: 'KickGoal', laneDrive: 'LaneDrive', parking: 'Parking', eggRescue: 'EggRescue', feedDino: 'FeedDino' };
-    const colors: Record<string, string> = { stadium: '#3ec16a', race: '#ff9f1c', dino: '#2fb0e8' };
+    const icon: Record<string, [string, number]> = { ballCount: ['ball', 1.2], kickGoal: ['goal', 0.55], laneDrive: ['car_rear_red', 0.75], parking: ['car_top_blue', 0.6], eggRescue: ['egg', 0.85], feedDino: ['fruit_apple', 1.5], hoopShot: ['bball', 1.2], basketCount: ['scoreboard', 0.4] };
+    const scenes = GAME_SCENES;
+    const colors: Record<string, string> = { stadium: '#3ec16a', race: '#ff9f1c', dino: '#2fb0e8', basket: '#ff6b1a' };
     all.forEach(({ w, g }, i) => {
-      const col = i % 3, row = Math.floor(i / 3);
-      const x = W / 2 + (1 - col) * 520, y = 520 + row * 340;
-      const open = Save.data.stars >= w.starsToUnlock;
-      const b = new Button(this, x, y, { w: 460, h: 300, color: open ? colors[w.id] ?? '#7a5cff' : '#8b8fb0', round: 0.18 }, () => {
-        if (!open) { Voice.say(`צריך עוד ${w.starsToUnlock - Save.data.stars} כוכבים כדי לפתוח את ${w.name}.`); return; }
+      const col = i % 4, row = Math.floor(i / 4);
+      const x = W / 2 + (1.5 - col) * 440, y = 500 + row * 330;
+      const open = Rewards.worldUnlocked(w.id);
+      const b = new Button(this, x, y, { w: 410, h: 290, color: open ? colors[w.id] ?? '#7a5cff' : '#8b8fb0', round: 0.18 }, () => {
+        if (!open) { Voice.say(`צריך עוד ${Math.max(1, w.starsToUnlock - Save.data.stars)} כוכבים, או לסיים את העולם הקודם, כדי לפתוח את ${w.name}.`); return; }
         go(this, scenes[g.id], { adventure: false });
       });
       const [k, s] = icon[g.id] ?? ['star', 1];
       b.add(this.add.image(0, -40, k).setScale(s));
-      b.add(txt(this, 0, 90, g.name, 44));
-      if (!open) b.add(this.add.image(150, -90, 'lock').setScale(0.5));
+      b.add(txt(this, 0, 90, g.name, 40));
+      if (!open) b.add(this.add.image(140, -90, 'lock').setScale(0.5));
       const st = Save.data.gameStars[g.id] ?? 0;
-      if (st) { b.add(this.add.image(-170, -100, 'star_small').setScale(0.8)); b.add(txt(this, -120, -102, String(st), 36, '#fff3a0', { rtl: false })); }
+      if (st) { b.add(this.add.image(-150, -100, 'star_small').setScale(0.8)); b.add(txt(this, -100, -102, String(st), 36, '#fff3a0', { rtl: false })); }
     });
   }
 }

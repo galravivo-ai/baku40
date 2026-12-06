@@ -62,8 +62,11 @@ export class MapScene extends Phaser.Scene {
       if (!step) Fx.confetti(this, W / 2, 300, 120);
       // Keep the adventure flowing: fly on to the next step by itself (the green button does the same sooner).
       else this.time.delayedCall(3200, () => this.continueAdventure());
-    } else if (data.unlocked) {
-      this.time.delayedCall(400, () => this.celebrateUnlock(data.unlocked!));
+    } else if (data.unlocked || this.newlyOpenWorld()) {
+      const id = data.unlocked ?? this.newlyOpenWorld()!;
+      const key = `world:${id}`;
+      if (!Save.data.seenUnlocks.includes(key)) { Save.data.seenUnlocks.push(key); Save.save(); }
+      this.time.delayedCall(400, () => this.celebrateUnlock(id));
     } else {
       this.time.delayedCall(400, () => Voice.say(Adventure.current() ? 'נועם, לאן נטוס היום? לחץ על אי, או על הכפתור הירוק כדי להמשיך בהרפתקה.' : 'אפשר לשחק בכל אי פתוח. לחץ על אי!'));
     }
@@ -126,13 +129,18 @@ export class MapScene extends Phaser.Scene {
     this.islands[w.id] = c;
   }
 
+  /** A world that opened (e.g. by finishing the one before it) but was never celebrated. */
+  private newlyOpenWorld(): string | undefined {
+    return Content.worlds.find((w) => w.starsToUnlock > 0 && Rewards.worldUnlocked(w.id) && !Save.data.seenUnlocks.includes(`world:${w.id}`))?.id;
+  }
+
   private pickWorld(w: WorldDef) {
     if (this.busy) return;
     Sound.unlock();
     if (!w.ready) { Voice.say(`${w.name} עוד בבנייה. בקרוב נוכל לבקר שם!`); this.shake(w.id); return; }
     if (!Rewards.worldUnlocked(w.id)) {
       const need = w.starsToUnlock - Save.data.stars;
-      Voice.say(`כדי לפתוח את ${w.name} צריך לאסוף עוד ${need} כוכבים. בוא נשחק!`);
+      Voice.say(`כדי לפתוח את ${w.name} צריך לאסוף עוד ${need} כוכבים, או לסיים את כל המשחקים בעולם הקודם. בוא נשחק!`);
       this.shake(w.id); return;
     }
     this.flyTo(w.id, () => go(this, 'WorldHub', { world: w.id }));

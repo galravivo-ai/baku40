@@ -152,6 +152,9 @@ export abstract class BaseGame extends Phaser.Scene {
 
   finish() {
     Save.data.gems += 1;
+    const wasDone = Rewards.worldCompleted(this.worldId);
+    Save.data.gamesDone[this.gameId] = (Save.data.gamesDone[this.gameId] ?? 0) + 1;
+    if (!wasDone && Rewards.worldCompleted(this.worldId)) this.pending.push(...Rewards.trophy('worldDone'));
     const unlocks: Unlock[] = [...this.pending, ...Rewards.checkUnlocks()];
     Save.save();
     this.scene.launch('Reward', { from: this.scene.key, stars: this.starsEarned, unlocks, adventure: this.adventure, world: this.worldId, gameId: this.gameId });

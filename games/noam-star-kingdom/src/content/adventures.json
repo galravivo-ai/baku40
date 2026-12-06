@@ -1,19 +1,160 @@
 {
-  "note": "Daily adventures. Each day is a list of steps. A step is a mini-game (game) or a short free-play break in a world (explore). Days repeat in a cycle; the learning engine picks the actual numbers and letters for each round.",
-  "days": [
-    { "title": "מכירים את הממלכה וסופרים", "steps": [
-      { "game": "ballCount" }, { "explore": "stadium" }, { "game": "kickGoal" }, { "game": "feedDino" } ] },
-    { "title": "מרוץ המספרים", "steps": [
-      { "game": "laneDrive" }, { "explore": "race" }, { "game": "parking" }, { "game": "kickGoal" } ] },
-    { "title": "מצילים את ביצי הדינוזאורים", "steps": [
-      { "game": "eggRescue" }, { "explore": "dino" }, { "game": "feedDino" }, { "game": "eggRescue" } ] },
-    { "title": "משימת גיבור: האותיות של נועם", "steps": [
-      { "game": "eggRescue", "letters": ["נ", "ו", "ע", "ם", "מ"] }, { "explore": "dino" }, { "game": "laneDrive", "skill": "letters" }, { "game": "ballCount" } ] },
-    { "title": "ספירה וכדורגל", "steps": [
-      { "game": "ballCount" }, { "game": "parking" }, { "explore": "stadium" }, { "game": "feedDino" } ] },
-    { "title": "חוזרים על מה שקשה", "review": true, "steps": [
-      { "game": "kickGoal" }, { "game": "eggRescue" }, { "explore": "race" }, { "game": "parking" } ] },
-    { "title": "הרפתקה משולבת", "steps": [
-      { "game": "laneDrive" }, { "game": "feedDino" }, { "explore": "dino" }, { "game": "kickGoal" }, { "game": "eggRescue" } ] }
-  ]
+ "note": "Daily adventures. Each day is a list of steps. A step is a mini-game (game) or a short free-play break in a world (explore). Days repeat in a cycle; the learning engine picks the actual numbers and letters for each round.",
+ "days": [
+  {
+   "title": "מכירים את הממלכה וסופרים",
+   "steps": [
+    {
+     "game": "ballCount"
+    },
+    {
+     "explore": "stadium"
+    },
+    {
+     "game": "kickGoal"
+    },
+    {
+     "game": "feedDino"
+    }
+   ]
+  },
+  {
+   "title": "מרוץ המספרים",
+   "steps": [
+    {
+     "game": "laneDrive"
+    },
+    {
+     "explore": "race"
+    },
+    {
+     "game": "parking"
+    },
+    {
+     "game": "kickGoal"
+    },
+    {
+     "game": "hoopShot"
+    }
+   ]
+  },
+  {
+   "title": "מצילים את ביצי הדינוזאורים",
+   "steps": [
+    {
+     "game": "eggRescue"
+    },
+    {
+     "explore": "dino"
+    },
+    {
+     "game": "feedDino"
+    },
+    {
+     "game": "eggRescue"
+    }
+   ]
+  },
+  {
+   "title": "אלופי הכדורסל",
+   "steps": [
+    {
+     "game": "hoopShot"
+    },
+    {
+     "explore": "basket"
+    },
+    {
+     "game": "basketCount"
+    },
+    {
+     "game": "hoopShot",
+     "skill": "letters"
+    }
+   ]
+  },
+  {
+   "title": "משימת גיבור: האותיות של נועם",
+   "steps": [
+    {
+     "game": "eggRescue",
+     "letters": [
+      "נ",
+      "ו",
+      "ע",
+      "ם",
+      "מ"
+     ]
+    },
+    {
+     "explore": "dino"
+    },
+    {
+     "game": "laneDrive",
+     "skill": "letters"
+    },
+    {
+     "game": "ballCount"
+    }
+   ]
+  },
+  {
+   "title": "ספירה וכדורגל",
+   "steps": [
+    {
+     "game": "ballCount"
+    },
+    {
+     "game": "parking"
+    },
+    {
+     "explore": "stadium"
+    },
+    {
+     "game": "feedDino"
+    }
+   ]
+  },
+  {
+   "title": "חוזרים על מה שקשה",
+   "review": true,
+   "steps": [
+    {
+     "game": "kickGoal"
+    },
+    {
+     "game": "eggRescue"
+    },
+    {
+     "explore": "race"
+    },
+    {
+     "game": "parking"
+    }
+   ]
+  },
+  {
+   "title": "הרפתקה משולבת",
+   "steps": [
+    {
+     "game": "laneDrive"
+    },
+    {
+     "game": "feedDino"
+    },
+    {
+     "game": "basketCount"
+    },
+    {
+     "explore": "dino"
+    },
+    {
+     "game": "kickGoal"
+    },
+    {
+     "game": "eggRescue"
+    }
+   ]
+  }
+ ]
 }

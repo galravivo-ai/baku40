@@ -7,6 +7,7 @@ import { Rewards, type Unlock } from './rewards';
 
 export const GAME_SCENES: Record<string, string> = {
   ballCount: 'BallCount', kickGoal: 'KickGoal', laneDrive: 'LaneDrive', parking: 'Parking', eggRescue: 'EggRescue', feedDino: 'FeedDino',
+  hoopShot: 'HoopShot', basketCount: 'BasketCount',
 };
 
 export const Adventure = {

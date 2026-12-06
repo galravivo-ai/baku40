@@ -37,6 +37,7 @@ export interface SaveData {
   stars: number;
   gems: number;
   gameStars: Record<string, number>;
+  gamesDone: Record<string, number>;   // finished plays per mini-game
   plays: Record<string, number>;
   cars: string[]; activeCar: string;
   costumes: string[]; activeCostume: string;
@@ -62,7 +63,7 @@ const emptySkill = (): SkillState => ({ level: 1, streak: 0, errStreak: 0, items
 
 function fresh(): SaveData {
   return {
-    version: 1, stars: 0, gems: 0, gameStars: {}, plays: {},
+    version: 1, stars: 0, gems: 0, gameStars: {}, gamesDone: {}, plays: {},
     cars: ['red'], activeCar: 'red', costumes: ['classic'], activeCostume: 'classic',
     dinos: {}, trophies: [], seenUnlocks: [],
     skills: { numbers: emptySkill(), counting: emptySkill(), letters: emptySkill(), letterMatch: emptySkill(), sequence: emptySkill() },

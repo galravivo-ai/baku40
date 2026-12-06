@@ -25,7 +25,7 @@ export const Rewards = {
     }
     for (const w of Content.worlds) {
       const key = `world:${w.id}`;
-      if (w.ready && w.starsToUnlock > 0 && w.starsToUnlock <= d.stars && !d.seenUnlocks.includes(key)) {
+      if (w.ready && w.starsToUnlock > 0 && this.worldUnlocked(w.id) && !d.seenUnlocks.includes(key)) {
         d.seenUnlocks.push(key);
         out.push({ kind: 'world', item: { id: w.id, name: w.name } });
       }
@@ -57,9 +57,20 @@ export const Rewards = {
     return pick;
   },
 
+  /** A world opens with enough stars, or as soon as every game of the world before it was completed. */
   worldUnlocked(id: string): boolean {
+    const i = Content.worlds.findIndex((x) => x.id === id);
+    const w = Content.worlds[i];
+    if (!w || !w.ready) return false;
+    if (Save.data.stars >= w.starsToUnlock) return true;
+    const prev = Content.worlds[i - 1];
+    return !!prev && this.worldCompleted(prev.id) && this.worldUnlocked(prev.id);
+  },
+
+  /** Every mini-game of the world was finished at least once. */
+  worldCompleted(id: string): boolean {
     const w = Content.worlds.find((x) => x.id === id);
-    return !!w && w.ready && Save.data.stars >= w.starsToUnlock;
+    return !!w && w.ready && w.games.length > 0 && w.games.every((g) => (Save.data.gamesDone?.[g.id] ?? 0) > 0 || (Save.data.gameStars[g.id] ?? 0) >= 3);
   },
 
   carColor(id = Save.data.activeCar): string {

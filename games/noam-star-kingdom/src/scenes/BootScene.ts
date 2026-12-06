@@ -2,6 +2,7 @@ import Phaser from 'phaser';
 import { Content } from '../core/content';
 import { carColorTextures, dinoTextures, icons, make, noamHead, noamParts, registerAll } from '../art/textures';
 import { islandTextures } from '../art/islands';
+import { basketTextures } from '../art/basket';
 import { Save } from '../core/save';
 import { FONT } from '../core/fonts';
 import { lin, rr, starPath, fs } from '../art/draw';
@@ -16,6 +17,7 @@ export class BootScene extends Phaser.Scene {
     const jobs: (() => void)[] = [
       () => registerAll(this),
       () => icons(this),
+      () => basketTextures(this),
       () => islandTextures(this),
       () => Content.rewards.cars.forEach((c) => carColorTextures(this, c.id, c.color ?? '#e8423a')),
       () => Content.rewards.dinos.forEach((d) => dinoTextures(this, d.id, d.color ?? '#5fd39a')),

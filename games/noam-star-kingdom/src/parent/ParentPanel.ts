@@ -10,7 +10,7 @@ import { Adventure } from '../core/adventure';
 const SKILL_NAMES: Record<SkillId, string> = {
   numbers: 'זיהוי מספרים', counting: 'ספירה והתאמת מספר לכמות', letters: 'זיהוי אותיות (לפי שם)', letterMatch: 'התאמת אותיות זהות', sequence: 'מספר חסר ברצף',
 };
-const GAME_NAMES: Record<string, string> = { ballCount: 'אוספים כדורים', kickGoal: 'בעיטה לשער', laneDrive: 'נוהגים בנתיב', parking: 'חניון', eggRescue: 'ביצי דינוזאור', feedDino: 'מאכילים דינוזאור' };
+const GAME_NAMES: Record<string, string> = { ballCount: 'אוספים כדורים', kickGoal: 'בעיטה לשער', laneDrive: 'נוהגים בנתיב', parking: 'חניון', eggRescue: 'ביצי דינוזאור', feedDino: 'מאכילים דינוזאור', hoopShot: 'קולעים לסל', basketCount: 'סופרים סלים' };
 const HAIR = [['#5a3a22', 'חום'], ['#2a1d16', 'שחור'], ['#c98a3a', 'בלונד כהה'], ['#e8c070', 'בלונד'], ['#a0461f', 'ג׳ינג׳י']];
 const SKIN = [['#f2c7a0', 'בהיר'], ['#ffdcb8', 'בהיר מאוד'], ['#d9a27a', 'שזוף'], ['#b97f55', 'כהה'], ['#8a5a3b', 'כהה מאוד']];
 

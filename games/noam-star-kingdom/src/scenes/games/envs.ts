@@ -2,6 +2,7 @@
 import Phaser from 'phaser';
 import { skyTexture, hillsTexture } from '../../art/islands';
 import { W, H } from '../../ui/ui';
+import { courtFloor } from '../../art/basket';
 
 export function stadium(scene: Phaser.Scene, horizon = 430) {
   skyTexture(scene, 'sky_stadium', '#4aa8ff', '#a8dcff', '#e9f7ff');
@@ -60,4 +61,24 @@ export function dinoValley(scene: Phaser.Scene, groundY = 640) {
   bird.setPosition(-60, 160);
   scene.tweens.add({ targets: bird, x: W + 60, y: 120, duration: 22000, repeat: -1 });
   return groundY;
+}
+
+/** Indoor basketball arena: crowd, banners, lights and a wooden court. */
+export function court(scene: Phaser.Scene, horizon = 520) {
+  skyTexture(scene, 'sky_court', '#3b3f8f', '#6a5fc0', '#a98fe0');
+  scene.add.image(W / 2, H / 2, 'sky_court').setDepth(-100);
+  // lights
+  for (let i = 0; i < 6; i++) {
+    const x = 160 + i * 320;
+    const l = scene.add.image(x, 40, 'glow').setScale(1.4).setAlpha(0.5).setBlendMode('ADD').setDepth(-96);
+    scene.tweens.add({ targets: l, alpha: 0.25, yoyo: true, repeat: -1, duration: 1200 + i * 150 });
+  }
+  const stands = scene.add.image(W / 2, horizon - 150, 'stands').setDepth(-80);
+  scene.tweens.add({ targets: stands, y: stands.y - 4, duration: 300, yoyo: true, repeat: -1 });
+  const g = scene.add.graphics().setDepth(-75);
+  const cols = [0xff8a1f, 0x7a5cff, 0xffd23a, 0x2fb0e8];
+  for (let i = 0; i < 8; i++) g.fillStyle(cols[i % 4]).fillRoundedRect(i * 240 + 6, horizon - 22, 228, 34, 8);
+  courtFloor(scene, 'court_floor', W, H - horizon);
+  scene.add.image(W / 2, horizon, 'court_floor').setOrigin(0.5, 0).setDepth(-70);
+  return horizon;
 }

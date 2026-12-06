@@ -16,6 +16,7 @@ import { Adventure, GAME_SCENES } from '../core/adventure';
 const WORLD_W = 3800;
 const GAME_ICON: Record<string, [string, number]> = {
   ballCount: ['ball', 1.1], kickGoal: ['goal', 0.45], laneDrive: ['car_rear_red', 0.6], parking: ['car_top_blue', 0.5], eggRescue: ['egg', 0.7], feedDino: ['fruit_apple', 1.3],
+  hoopShot: ['bball', 1.1], basketCount: ['scoreboard', 0.35],
 };
 
 interface Sparkle { img: Phaser.GameObjects.Image; gx: number; gy: number; high: boolean }
@@ -96,7 +97,7 @@ export class WorldHubScene extends Phaser.Scene {
       }
       return im;
     };
-    for (let x = 200; x < WORLD_W; x += 560) put(id === 'dino' ? 'palm' : id === 'race' ? 'pine' : 'tree', x + Phaser.Math.Between(-80, 80), 770, 0.8, false).setDepth(-60);
+    for (let x = 200; x < WORLD_W; x += 560) put(id === 'dino' ? 'palm' : id === 'race' || id === 'basket' ? 'pine' : 'tree', x + Phaser.Math.Between(-80, 80), 770, 0.8, false).setDepth(-60);
     for (let i = 0; i < 18; i++) this.add.image(Phaser.Math.Between(60, WORLD_W - 60), Phaser.Math.Between(790, 1060), 'flower').setDepth(-65).setScale(0.9);
     if (id === 'stadium') {
       const st = this.add.image(1900, 640, 'stands').setScale(1, 0.7).setDepth(-75).setScrollFactor(0.9);
@@ -132,6 +133,14 @@ export class WorldHubScene extends Phaser.Scene {
       put('nest', 3300, 960, 0.4);
       for (const x of [1000, 2900]) put('rock', x, 840, 0.8);
       put('mushroom', 1800, 1000, 0.9);
+    } else if (id === 'basket') {
+      for (const [x, flip] of [[470, false], [3460, true]] as [number, boolean][]) put('hoop', x, 830, 0.75).setFlipX(flip);
+      this.add.image(1950, 560, 'scoreboard').setScale(0.8).setDepth(-62).setScrollFactor(0.9);
+      const coach = put('bear', 1950, 840, 0.6);
+      this.tweens.add({ targets: coach, x: 2350, duration: 6000, yoyo: true, repeat: -1, ease: 'Sine.easeInOut', onYoyo: () => coach.setFlipX(true), onRepeat: () => coach.setFlipX(false) });
+      const b = this.add.image(1300, 940, 'bball').setScale(0.6);
+      this.ball = { img: b, vx: 0, vy: 0 };
+      for (const x of [1500, 2700]) put('cone', x, 1040, 0.7);
     }
   }
 
