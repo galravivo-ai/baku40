@@ -58,8 +58,10 @@ export class MapScene extends Phaser.Scene {
     if (data.fromAdventure) {
       this.noam.act('celebrate', 1500);
       const step = Adventure.current();
-      this.time.delayedCall(500, () => Voice.say(step ? 'כל הכבוד, נועם! ההרפתקה ממשיכה. לחץ על הכפתור הירוק!' : 'וואו! סיימת את ההרפתקה של היום! איזה גיבור אתה!'));
+      this.time.delayedCall(500, () => Voice.say(step ? 'כל הכבוד, נועם! ממשיכים לשלב הבא בהרפתקה!' : 'וואו! סיימת את ההרפתקה! איזה גיבור אתה! רוצה הרפתקה חדשה? לחץ על הכפתור הכחול.'));
       if (!step) Fx.confetti(this, W / 2, 300, 120);
+      // Keep the adventure flowing: fly on to the next step by itself (the green button does the same sooner).
+      else this.time.delayedCall(3200, () => this.continueAdventure());
     } else if (data.unlocked) {
       this.time.delayedCall(400, () => this.celebrateUnlock(data.unlocked!));
     } else {
@@ -142,6 +144,16 @@ export class MapScene extends Phaser.Scene {
     this.tweens.add({ targets: c, x: c.x + 10, yoyo: true, repeat: 3, duration: 60 });
   }
 
+  /** Fly to the world of the current adventure step and start it. */
+  continueAdventure() {
+    if (this.busy) return;
+    const s = Adventure.current();
+    if (!s) return;
+    const { key, data } = Adventure.launch(s);
+    const worldId = s.explore ?? Content.worlds.find((w) => w.games.some((g) => g.id === s.game))?.id ?? 'stadium';
+    this.flyTo(worldId, () => go(this, key, data));
+  }
+
   flyTo(id: string, then: () => void) {
     this.busy = true;
     const [x, y] = POS[id];
@@ -164,13 +176,19 @@ export class MapScene extends Phaser.Scene {
     const y = H - 92;
     const step = Adventure.current();
     const steps = Adventure.steps();
-    const cont = new Button(this, W / 2, y, { w: 520, h: 140, color: step ? '#3ec16a' : '#2fb0e8', icon: step ? 'play' : 'star', label: step ? 'המשך בהרפתקה' : 'ההרפתקה הושלמה!', size: 48 }, () => {
+    const cont = new Button(this, W / 2, y, { w: 520, h: 140, color: step ? '#3ec16a' : '#2fb0e8', icon: step ? 'play' : 'star', label: step ? 'המשך בהרפתקה' : 'הרפתקה חדשה!', size: 48 }, () => {
       if (this.busy) return;
-      const s = Adventure.current();
-      if (!s) { Voice.say('סיימת את ההרפתקה של היום! אפשר לשחק במשחקים החופשיים או לבקר באיים.'); Fx.confetti(this, W / 2, y - 80, 50); return; }
-      const { key, data } = Adventure.launch(s);
-      const worldId = s.explore ?? Content.worlds.find((w) => w.games.some((g) => g.id === s.game))?.id ?? 'stadium';
-      this.flyTo(worldId, () => go(this, key, data));
+      if (!Adventure.current()) {
+        // Today's adventure is done: start the next one right away.
+        Adventure.startNext();
+        Sound.play('success');
+        Fx.confetti(this, W / 2, y - 80, 50);
+        Voice.say(`הרפתקה חדשה: ${Adventure.day().title}! יוצאים לדרך!`);
+        this.busy = true;
+        this.time.delayedCall(1800, () => { this.busy = false; this.continueAdventure(); });
+        return;
+      }
+      this.continueAdventure();
     });
     cont.setDepth(9000);
     if (step) cont.pulse();
@@ -199,7 +217,7 @@ export class MapScene extends Phaser.Scene {
         delay: 30, loop: true, callback: () => {
           const p = Math.min(1, (this.time.now - start) / 2000);
           ring.clear().lineStyle(10, 0xffd23a).beginPath().arc(pb.x, pb.y, 76, -Math.PI / 2, -Math.PI / 2 + p * Math.PI * 2).strokePath();
-          if (p >= 1) { holdT?.remove(); ring.clear(); Voice.stop(); openParentArea(() => this.scene.restart()); }
+          if (p >= 1) { holdT?.remove(); ring.clear(); Voice.stop(); this.busy = true; openParentArea(() => this.scene.restart()); }
         },
       });
     });

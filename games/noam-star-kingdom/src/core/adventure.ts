@@ -15,7 +15,7 @@ export const Adventure = {
     const d = today();
     if (a.date !== d) {
       const first = a.date === '';
-      Save.data.adventure = { date: d, day: first ? 0 : (a.day + 1) % Content.days.length, step: 0, done: false };
+      Save.data.adventure = { date: d, day: first ? 0 : (a.day + 1) % Content.days.length, step: 0, done: false, plan: [], extra: 0 };
       Save.save();
     }
   },
@@ -25,8 +25,8 @@ export const Adventure = {
     return Content.days[Save.data.adventure.day % Content.days.length];
   },
 
-  /** Today's steps, trimmed so the number of mini-games matches the parent's setting. */
-  steps(): AdventureStep[] {
+  /** Build the step list for the current day, trimmed so the number of mini-games matches the parent's setting. */
+  buildPlan(): AdventureStep[] {
     const max = Save.data.settings.tasksPerDay;
     const out: AdventureStep[] = [];
     let games = 0;
@@ -37,6 +37,38 @@ export const Adventure = {
       out.push(s);
     }
     return out;
+  },
+
+  /**
+   * Today's steps. The list is fixed once the adventure starts, so unlocking a world in the
+   * middle (which makes more games playable) doesn't shift the steps under the child's feet.
+   */
+  steps(): AdventureStep[] {
+    const a = Save.data.adventure;
+    this.ensureToday();
+    if (!a.plan?.length || (a.step === 0 && !a.done)) {
+      a.plan = this.buildPlan();
+      Save.save();
+    }
+    return a.plan!;
+  },
+
+  /** Start the next adventure right away (after today's one is finished). */
+  startNext() {
+    const a = Save.data.adventure;
+    a.day = (a.day + 1) % Content.days.length;
+    a.step = 0;
+    a.done = false;
+    a.extra = (a.extra ?? 0) + 1;
+    a.plan = [];
+    Save.save();
+  },
+
+  /** Restart today's adventure from the first step (parent area). */
+  restart() {
+    const a = Save.data.adventure;
+    a.step = 0; a.done = false; a.plan = [];
+    Save.save();
   },
 
   playable(gameId: string): boolean {
@@ -57,6 +89,8 @@ export const Adventure = {
 
   advance(): Unlock[] {
     const a = Save.data.adventure;
+    if (a.done) return [];
+    this.steps();
     a.step++;
     let unlocks: Unlock[] = [];
     if (a.step >= this.steps().length) {

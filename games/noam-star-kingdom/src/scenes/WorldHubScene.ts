@@ -239,7 +239,8 @@ export class WorldHubScene extends Phaser.Scene {
     // portals
     const atStation = this.stations.find((s) => Math.abs(s.x - this.noam.x) < 100 && this.noam.y > 820 && this.noam.y < 980);
     if (!atStation) this.armed = true;
-    else if (this.armed && !this.riding) this.enterGame(atStation.game);
+    // During an adventure "explore" step the gates are closed, so the step can't be left by accident.
+    else if (this.armed && !this.riding && !(this.adventure && this.goal)) this.enterGame(atStation.game);
   }
 
   private collect(s: Sparkle) {

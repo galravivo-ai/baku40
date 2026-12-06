@@ -211,7 +211,7 @@ function settings(m: HTMLElement) {
     const k = c.dataset.n as 'tasksPerDay' | 'minutes';
     s[k] = Math.max(Number(c.min), Math.min(Number(c.max), Math.round(Number(c.value) || 1))); save();
   }));
-  m.querySelector('[data-restart]')!.addEventListener('click', () => { Save.data.adventure.step = 0; Save.data.adventure.done = false; save(); alert('ההרפתקה של היום תתחיל מההתחלה.'); });
+  m.querySelector('[data-restart]')!.addEventListener('click', () => { Adventure.restart(); save(); const b = m.querySelector('[data-restart]') as HTMLElement; b.textContent = 'ההרפתקה תתחיל מההתחלה'; });
   m.querySelectorAll<HTMLInputElement>('input[name=voice]').forEach((r) => r.addEventListener('change', () => { s.voice = r.value as Settings['voice']; save(); }));
   m.querySelector<HTMLInputElement>('[data-rate]')!.addEventListener('change', (e) => { s.rate = Number((e.target as HTMLInputElement).value); save(); });
   m.querySelector('[data-test]')!.addEventListener('click', () => { Sound.unlock(); Voice.say('שלום נועם! בוא נמצא את המספר שלוש!'); });

@@ -1,3 +1,4 @@
+import type { AdventureStep } from './content';
 // Progress Manager: everything is stored locally in this browser (localStorage).
 // Nothing is sent anywhere.
 import type { SkillId } from './content';
@@ -45,7 +46,7 @@ export interface SaveData {
   skills: Record<SkillId, SkillState>;
   settings: Settings;
   log: Record<string, DayLog>;
-  adventure: { date: string; day: number; step: number; done: boolean };
+  adventure: { date: string; day: number; step: number; done: boolean; plan?: AdventureStep[]; extra?: number };
   daysPlayed: string[];
   lastWorld: string;
 }
@@ -71,7 +72,7 @@ function fresh(): SaveData {
       tasksPerDay: 4, minutes: 15, voice: 'auto', rate: 0.9, music: true, sfx: true,
       hair: '#5a3a22', skin: '#f2c7a0',
     },
-    log: {}, adventure: { date: '', day: 0, step: 0, done: false }, daysPlayed: [], lastWorld: 'stadium',
+    log: {}, adventure: { date: '', day: 0, step: 0, done: false, plan: [], extra: 0 }, daysPlayed: [], lastWorld: 'stadium',
   };
 }
 
