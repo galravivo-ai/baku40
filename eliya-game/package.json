@@ -1,0 +1,22 @@
+{
+  "name": "eliya-game",
+  "private": true,
+  "version": "0.1.0",
+  "description": "אליה בארץ הקסמים – משחק הרפתקאות לתרגול תקשורת ושפה",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@fontsource/rubik": "^5.3.1",
+    "@fontsource/varela-round": "^5.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
+}

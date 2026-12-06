@@ -1,0 +1,19 @@
+[
+  { "id": "w-ball",   "text": "כדור",  "phrase": "כדור גדול",   "sentence": "אליה זורק כדור",      "category": "צעצועים", "action": "זורקים",  "image": "builtin:ball",   "familiarity": "emerging", "active": true },
+  { "id": "w-car",    "text": "אוטו",  "phrase": "אוטו נוסע",   "sentence": "האוטו נוסע מהר",      "category": "כלי רכב", "action": "נוסעים",  "image": "builtin:car",    "familiarity": "emerging", "active": true },
+  { "id": "w-dog",    "text": "כלב",   "phrase": "כלב רץ",      "sentence": "הכלב רץ מהר",         "category": "חיות",    "action": "רצים",    "image": "builtin:dog",    "familiarity": "emerging", "active": true },
+  { "id": "w-water",  "text": "מים",   "phrase": "עוד מים",     "sentence": "אני רוצה מים",        "category": "אוכל",    "action": "שותים",   "image": "builtin:water",  "familiarity": "new",      "active": true },
+  { "id": "w-banana", "text": "בננה",  "phrase": "תן בננה",     "sentence": "הקוף אוכל בננה",      "category": "אוכל",    "action": "אוכלים",  "image": "builtin:banana", "familiarity": "new",      "active": true },
+  { "id": "w-cat",    "text": "חתול",  "phrase": "חתול ישן",    "sentence": "החתול ישן במיטה",     "category": "חיות",    "action": "ישנים",   "image": "builtin:cat",    "familiarity": "new",      "active": false },
+  { "id": "w-cow",    "text": "פרה",   "phrase": "פרה אוכלת",   "sentence": "הפרה אוכלת עשב",      "category": "חיות",    "action": "אוכלים",  "image": "builtin:cow",    "familiarity": "new",      "active": false },
+  { "id": "w-duck",   "text": "ברווז", "phrase": "ברווז שוחה",  "sentence": "הברווז שוחה במים",    "category": "חיות",    "action": "שוחים",   "image": "builtin:duck",   "familiarity": "new",      "active": false },
+  { "id": "w-horse",  "text": "סוס",   "phrase": "סוס קופץ",    "sentence": "הסוס קופץ גבוה",      "category": "חיות",    "action": "קופצים",  "image": "builtin:horse",  "familiarity": "new",      "active": false },
+  { "id": "w-monkey", "text": "קוף",   "phrase": "קוף מצחיק",   "sentence": "הקוף קופץ על העץ",    "category": "חיות",    "action": "קופצים",  "image": "builtin:monkey", "familiarity": "new",      "active": false },
+  { "id": "w-sheep",  "text": "כבשה",  "phrase": "כבשה לבנה",   "sentence": "הכבשה אומרת מה",      "category": "חיות",    "action": "הולכים",  "image": "builtin:sheep",  "familiarity": "new",      "active": false },
+  { "id": "w-lion",   "text": "אריה",  "phrase": "אריה גדול",   "sentence": "האריה שואג חזק",      "category": "חיות",    "action": "שואגים",  "image": "builtin:lion",   "familiarity": "new",      "active": false },
+  { "id": "w-truck",  "text": "משאית", "phrase": "משאית גדולה", "sentence": "המשאית נוסעת לאט",    "category": "כלי רכב", "action": "נוסעים",  "image": "builtin:truck",  "familiarity": "new",      "active": false },
+  { "id": "w-apple",  "text": "תפוח",  "phrase": "רוצה תפוח",   "sentence": "אני רוצה תפוח אדום",  "category": "אוכל",    "action": "אוכלים",  "image": "builtin:apple",  "familiarity": "new",      "active": false },
+  { "id": "w-bread",  "text": "לחם",   "phrase": "עוד לחם",     "sentence": "אני אוכל לחם",        "category": "אוכל",    "action": "אוכלים",  "image": "builtin:bread",  "familiarity": "new",      "active": false },
+  { "id": "w-drum",   "text": "תוף",   "phrase": "מתופפים בתוף", "sentence": "אליה מתופף על התוף", "category": "צעצועים", "action": "מתופפים", "image": "builtin:drum",   "familiarity": "new",      "active": false },
+  { "id": "w-balloon","text": "בלון",  "phrase": "בלון אדום",   "sentence": "הבלון עף למעלה",      "category": "צעצועים", "action": "עפים",    "image": "builtin:balloon","familiarity": "new",      "active": false }
+]
