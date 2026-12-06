@@ -1,0 +1,22 @@
+{
+  "name": "noam-star-kingdom",
+  "version": "0.1.0",
+  "description": "נועם בממלכת הכוכבים – משחק לימודי לגיל 5",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/rubik": "^5.3.1",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "private": true,
+  "type": "module"
+}

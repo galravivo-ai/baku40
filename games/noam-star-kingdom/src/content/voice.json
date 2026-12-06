@@ -1,0 +1,1 @@
+{ "note": "Optional recorded Hebrew voice clips: map the exact sentence (or a key) to an audio file path relative to index.html, e.g. \"מעולה, נועם! הצלחת!\": \"voice/great.mp3\"", "clips": {} }

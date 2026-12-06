@@ -1,0 +1,46 @@
+{
+  "numbers": [
+    { "n": 1, "say": "אַחַת" },
+    { "n": 2, "say": "שְׁתַּיִם" },
+    { "n": 3, "say": "שָׁלוֹשׁ" },
+    { "n": 4, "say": "אַרְבַּע" },
+    { "n": 5, "say": "חָמֵשׁ" },
+    { "n": 6, "say": "שֵׁשׁ" },
+    { "n": 7, "say": "שֶׁבַע" },
+    { "n": 8, "say": "שְׁמוֹנֶה" },
+    { "n": 9, "say": "תֵּשַׁע" },
+    { "n": 10, "say": "עֶשֶׂר" }
+  ],
+  "letters": [
+    { "l": "א", "say": "אָלֶף" },
+    { "l": "ב", "say": "בֵּית" },
+    { "l": "ג", "say": "גִּימֶל" },
+    { "l": "ד", "say": "דָּלֶת" },
+    { "l": "ה", "say": "הֵא" },
+    { "l": "ו", "say": "וָו" },
+    { "l": "ז", "say": "זַיִן" },
+    { "l": "ח", "say": "חֵית" },
+    { "l": "ט", "say": "טֵית" },
+    { "l": "י", "say": "יוּד" },
+    { "l": "כ", "say": "כַּף" },
+    { "l": "ל", "say": "לָמֶד" },
+    { "l": "מ", "say": "מֵם" },
+    { "l": "ם", "say": "מֵם סוֹפִית" },
+    { "l": "נ", "say": "נוּן" },
+    { "l": "ס", "say": "סָמֶךְ" },
+    { "l": "ע", "say": "עַיִן" },
+    { "l": "פ", "say": "פֵּא" },
+    { "l": "צ", "say": "צָדִי" },
+    { "l": "ק", "say": "קוֹף" },
+    { "l": "ר", "say": "רֵישׁ" },
+    { "l": "ש", "say": "שִׁין" },
+    { "l": "ת", "say": "תָּו" }
+  ],
+  "letterOrder": ["א", "ב", "ג", "נ", "ו", "ע", "מ", "ם", "ד", "ה", "ל", "ר", "ש", "ת", "י", "כ", "פ", "ס", "ק", "ז", "ח", "ט", "צ"],
+  "stages": {
+    "1": { "name": "בסיס", "numMax": 5, "countMax": 5, "letterCount": 3, "choicesMax": 2, "skills": ["numbers", "counting", "letters", "letterMatch"] },
+    "2": { "name": "חיזוק", "numMax": 10, "countMax": 7, "letterCount": 8, "choicesMax": 3, "skills": ["numbers", "counting", "letters", "letterMatch"] },
+    "3": { "name": "התקדמות", "numMax": 10, "countMax": 10, "letterCount": 12, "choicesMax": 3, "skills": ["numbers", "counting", "letters", "letterMatch", "sequence"] },
+    "4": { "name": "מתקדם", "numMax": 10, "countMax": 10, "letterCount": 23, "choicesMax": 4, "skills": ["numbers", "counting", "letters", "letterMatch", "sequence"] }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "cars": [
+    { "id": "red", "name": "הברק האדום", "color": "#e8423a", "stars": 0 },
+    { "id": "blue", "name": "הטורבו הכחול", "color": "#2f7be8", "stars": 6 },
+    { "id": "yellow", "name": "השמש המהירה", "color": "#f7c325", "stars": 14 },
+    { "id": "green", "name": "הצפרדע הקופצת", "color": "#3dbb5a", "stars": 24 },
+    { "id": "purple", "name": "סגול הכוכבים", "color": "#8a4fe0", "stars": 36 },
+    { "id": "orange", "name": "הטיל הכתום", "color": "#ff8a1f", "stars": 50 }
+  ],
+  "costumes": [
+    { "id": "classic", "name": "גיבור כחול", "stars": 0 },
+    { "id": "fire", "name": "גיבור האש", "stars": 10 },
+    { "id": "jungle", "name": "גיבור הג'ונגל", "stars": 20 },
+    { "id": "galaxy", "name": "גיבור הגלקסיה", "stars": 32 },
+    { "id": "gold", "name": "גיבור הזהב", "stars": 45 }
+  ],
+  "dinos": [
+    { "id": "mint", "name": "מנטה", "color": "#5fd39a" },
+    { "id": "sky", "name": "שמיים", "color": "#5ab4f0" },
+    { "id": "sun", "name": "שמשון", "color": "#ffc93c" },
+    { "id": "berry", "name": "תותי", "color": "#ff7aa8" },
+    { "id": "grape", "name": "ענבל", "color": "#a07cf0" },
+    { "id": "lava", "name": "לבה", "color": "#ff8a4c" }
+  ],
+  "trophies": [
+    { "id": "firstStar", "name": "הכוכב הראשון" },
+    { "id": "firstGoal", "name": "הגול הראשון" },
+    { "id": "firstRace", "name": "מרוץ ראשון" },
+    { "id": "firstHatch", "name": "ביצה ראשונה בקעה" },
+    { "id": "dayDone", "name": "הרפתקה יומית הושלמה" },
+    { "id": "stars25", "name": "25 כוכבים" },
+    { "id": "allDinos", "name": "כל הדינוזאורים" },
+    { "id": "threeDays", "name": "שלושה ימי משחק" }
+  ]
+}

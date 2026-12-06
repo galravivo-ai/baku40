@@ -1,0 +1,23 @@
+{
+  "worlds": [
+    { "id": "stadium", "name": "אצטדיון האלופים", "starsToUnlock": 0, "ready": true,
+      "games": [
+        { "id": "ballCount", "name": "אוספים כדורים", "icon": "ball" },
+        { "id": "kickGoal", "name": "בעיטה לשער", "icon": "goal" }
+      ] },
+    { "id": "race", "name": "מרוץ המכוניות", "starsToUnlock": 4, "ready": true,
+      "games": [
+        { "id": "laneDrive", "name": "נוהגים בנתיב", "icon": "car" },
+        { "id": "parking", "name": "חניון המכוניות", "icon": "parking" }
+      ] },
+    { "id": "dino", "name": "עמק הדינוזאורים", "starsToUnlock": 8, "ready": true,
+      "games": [
+        { "id": "eggRescue", "name": "מצילים ביצים", "icon": "egg" },
+        { "id": "feedDino", "name": "מאכילים דינוזאור", "icon": "fruit" }
+      ] },
+    { "id": "basket", "name": "מגרש הכדורסל", "starsToUnlock": 9999, "ready": false, "games": [] },
+    { "id": "forest", "name": "יער החיות", "starsToUnlock": 9999, "ready": false, "games": [] },
+    { "id": "city", "name": "עיר גיבורי־העל", "starsToUnlock": 9999, "ready": false, "games": [] },
+    { "id": "castle", "name": "טירת הכוכבים", "starsToUnlock": 9999, "ready": false, "games": [] }
+  ]
+}
