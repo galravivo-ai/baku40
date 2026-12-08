@@ -51,7 +51,8 @@ class LearningEngine {
   universe(skill: SkillId): string[] {
     const s = Save.data.settings;
     if (skill === 'letters' || skill === 'letterMatch') {
-      if (this.focus.letters?.length) return this.focus.letters;
+      const focus = s.letters?.length ? this.focus.letters?.filter((l) => s.letters!.includes(l)) : this.focus.letters;
+      if (focus?.length) return focus;
       if (s.letters?.length) return s.letters;
       return Content.curriculum.letterOrder.slice(0, this.stage.letterCount);
     }
@@ -70,7 +71,7 @@ class LearningEngine {
   /** Items already practised (or chosen by the parent), in curriculum order. */
   introduced(skill: SkillId): string[] {
     const u = this.universe(skill);
-    const manual = (skill.startsWith('letter') ? Save.data.settings.letters : Save.data.settings.numbers) || this.focus.letters;
+    const manual = (skill.startsWith('letter') ? Save.data.settings.letters || this.focus.letters : Save.data.settings.numbers);
     if (manual?.length) return u;
     const n0 = Math.min(INITIAL[skill], u.length);
     return u.filter((it, i) => i < n0 || this.stat(skill, it).seen >= 3);

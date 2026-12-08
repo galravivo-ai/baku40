@@ -33,7 +33,7 @@ export interface Settings {
   skin: string;
 }
 export interface SaveData {
-  version: 1;
+  version: number;
   stars: number;
   gems: number;
   gameStars: Record<string, number>;
@@ -59,16 +59,37 @@ export const today = () => {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 };
 
-const emptySkill = (): SkillState => ({ level: 1, streak: 0, errStreak: 0, items: {} });
+const emptySkill = (level = 1): SkillState => ({ level, streak: 0, errStreak: 0, items: {} });
+
+/** Noam's current practice set (chosen by the parent): letters א–ד, numbers 1–5. */
+export const PRACTICE = { numbers: [1, 2, 3, 4, 5], letters: ['א', 'ב', 'ג', 'ד'] };
+const SAVE_VERSION = 2;
+/** Skills start (or are raised) to this level: 3 choices, no helper dots on number boards. */
+const START_LEVEL = 3;
+
+/** One-time upgrades of saved progress. Stars, rewards and adventure progress are kept. */
+function migrate(d: SaveData) {
+  if ((d.version ?? 1) < 2) {
+    // v2: practise letters א–ד and numbers 1–5, one notch harder (stage 2, level 3).
+    d.settings.stage = Math.max(d.settings.stage, 2) as SaveData['settings']['stage'];
+    d.settings.numbers = [...PRACTICE.numbers];
+    d.settings.letters = [...PRACTICE.letters];
+    for (const k of ['numbers', 'counting', 'letters', 'letterMatch'] as const) {
+      const s = d.skills[k];
+      s.level = Math.max(s.level, START_LEVEL); s.streak = 0; s.errStreak = 0;
+    }
+  }
+  d.version = SAVE_VERSION;
+}
 
 function fresh(): SaveData {
   return {
-    version: 1, stars: 0, gems: 0, gameStars: {}, gamesDone: {}, plays: {},
+    version: SAVE_VERSION, stars: 0, gems: 0, gameStars: {}, gamesDone: {}, plays: {},
     cars: ['red'], activeCar: 'red', costumes: ['classic'], activeCostume: 'classic',
     dinos: {}, trophies: [], seenUnlocks: [],
-    skills: { numbers: emptySkill(), counting: emptySkill(), letters: emptySkill(), letterMatch: emptySkill(), sequence: emptySkill() },
+    skills: { numbers: emptySkill(START_LEVEL), counting: emptySkill(START_LEVEL), letters: emptySkill(START_LEVEL), letterMatch: emptySkill(START_LEVEL), sequence: emptySkill() },
     settings: {
-      stage: 1, numbers: null, letters: null,
+      stage: 2, numbers: [...PRACTICE.numbers], letters: [...PRACTICE.letters],
       skills: { numbers: true, counting: true, letters: true, letterMatch: true, sequence: true },
       tasksPerDay: 4, minutes: 15, voice: 'auto', rate: 0.9, music: true, sfx: true,
       hair: '#5a3a22', skin: '#f2c7a0',
@@ -95,7 +116,7 @@ class SaveManager {
   load() {
     try {
       const raw = localStorage.getItem(KEY);
-      if (raw) this.data = merge(fresh(), JSON.parse(raw));
+      if (raw) { this.data = merge(fresh(), JSON.parse(raw)); migrate(this.data); this.flush(); }
     } catch { this.data = fresh(); }
   }
 
@@ -120,7 +141,7 @@ class SaveManager {
   }
 
   export(): string { return JSON.stringify(this.data, null, 2); }
-  import(json: string) { this.data = merge(fresh(), JSON.parse(json)); this.flush(); }
+  import(json: string) { this.data = merge(fresh(), JSON.parse(json)); migrate(this.data); this.flush(); }
 }
 
 export const Save = new SaveManager();
